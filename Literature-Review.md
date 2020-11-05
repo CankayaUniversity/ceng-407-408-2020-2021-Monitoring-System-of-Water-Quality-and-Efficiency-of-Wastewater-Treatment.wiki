@@ -1,3 +1,25 @@
+# Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Abstract](#abstract)
+- [Introduction](#introduction)
+- [Related Work](#related-work)
+  - [Machine Learning Methods for Better Water Quality Prediction](#machine-learning-methods-for-better-water-quality-prediction)
+    - [Dataset and Data Processing](#dataset-and-data-processing)
+    - [Model Performance](#model-performance)
+  - [Study of Short-Term Water Quality Prediction Model Based on Wavelet Neural Network](#study-of-short-term-water-quality-prediction-model-based-on-wavelet-neural-network)
+    - [Dataset and Data Processing](#dataset-and-data-processing-1)
+    - [Model Performance](#model-performance-1)
+  - [Prediction of water quality time series data based on least squares support vector machine](#prediction-of-water-quality-time-series-data-based-on-least-squares-support-vector-machine)
+    - [Dataset and Data Processing](#dataset-and-data-processing-2)
+    - [Model Performance](#model-performance-2)
+- [Proposed System](#proposed-system)
+  - [Dataset](#dataset)
+  - [Water Quality Monitoring System](#water-quality-monitoring-system)
+    - [Tools and Frameworks](#tools-and-frameworks)
+  - [Water Quality Prediction](#water-quality-prediction)
+    - [Tools and Frameworks](#tools-and-frameworks-1)
+- [REFERENCES](#references)
+
 # Abstract
 In this project, we aim to design a web-based monitoring system for water quality and efficiency to be used for decision-making involving wastewater treatment plants. The current and present water quality data will be visualized by our web-based system. With our project, the quality of water will be predictable using machine learning algorithms. There are two parts to this project. Analyzing the water quality data for rivers, lakes, seas all around Turkey and analyzing the data for water treatment plants. The data for water treatment plants include samples taken from both the inlets and outlets of these plants.
 
@@ -32,10 +54,10 @@ This research paper [7] combines the wavelet transform with a Back Propagation (
 The dataset consists of measurements taken from Jishan Lake in Duchang Country, Jiangxi province, China. The research took the ecological environment monitoring data of the mussel aquaculture pond as research samples; each sample includes solar radiation, water temperature, dissolved oxygen, pH, humidity, and wind speed. The sampling period was from July 21 to July 27, 2010. Data were collected every 60 minutes for a total of 168 samples. 144 of the samples were used as training sets and 24 of them were used as test sets. Data was normalized because the dimensions of the sample data were different. This normalization step reduced the influence of the prediction performance. As for model input, the first half-hour of dissolved oxygen, PH, temperature, humidity, wind speed, and solar radiation were used. The subsequent dissolved oxygen predictive values were used as outputs. After properly training the model, the prediction of dissolved oxygen in freshwater pearl aquaculture ponds as possible.
 
 ### Model Performance
-Model performance was measured by Absolute Percentage Error (APE) and Mean Absolute Percentage Error(MAPE). The Wavelet Neural Network (WNN) outperformed BPNN and Elman NN by significantly lower APE. The model accuracy was greater than 90%. WNN also has higher prediction precision, stronger learning, and generalization ability compared to BPNN and Elman NN.
+Model performance was measured by Absolute Percentage Error (APE) and Mean Absolute Percentage Error(MAPE). The Wavelet Neural Network (WNN) outperformed BPNN and Elman NN by significantly lower APE. The model accuracy was greater than 90%. As shown in Figure 1, WNN also has higher prediction precision, stronger learning, and generalization ability compared to BPNN and Elman NN. [7]
 
 ![Figure 1](literaturefig1.png)
-Figure 1: WNN compared to BPNN, Elman NN, and Actual Data. WNN fitted the actual data better than other algorithms. (x axis: time in minutes and seconds, y axis: Predicted dissolved oxygen mg/L)[7]
+Figure 1: WNN compared to BPNN, Elman NN, and Actual Data. (x axis: time in minutes and seconds, y axis: Predicted dissolved oxygen mg/L)
  
 ## Prediction of water quality time series data based on least squares support vector machine
 This paper [8] proposes using least squares support vector machine (LS-SVM) algorithm to construct a non-linear time series forecasting model for predicting water quality.
