@@ -286,8 +286,10 @@ Functional Requirements
 
 **Diagram:**
 
-*Figure 1 : Management System Use Case
-Diagram*<img src="media/image1.png" style="width:6.00516in;height:5.16479in" />
+<figure>
+  <img src="usecase_admin.png" alt="use case" style="width:100%">
+  <figcaption>Figure 1: Management System Use Case Diagram</figcaption>
+</figure>
 
 **Brief Description:**
 
@@ -322,9 +324,10 @@ delete users and manage user permissions.
 
 **Diagram:**
 
-<img src="media/image2.png" style="width:7.26772in;height:5.45833in" />
-
-*Figure 2 : Data Entry System Use Case Diagram*
+<figure>
+  <img src="usecase_dataentryoperator.png" alt="use case" style="width:100%">
+  <figcaption>Figure 2: Data Entry System Use Case Diagram</figcaption>
+</figure>
 
 **Brief Description:**
 
@@ -336,7 +339,7 @@ they can only enter data in appropriate format to aid decision making.
 
 1.  Data entry operator can insert data to system
     1.  If data is not entered in the proper format, a request will be sent to a user to enter the data in proper format.
-    1.  If data is in proper format, data can be inserted to the database.
+    2.  If data is in proper format, data can be inserted to the database.
 
 ### Decision Maker Use Case
 
@@ -354,9 +357,10 @@ they can only enter data in appropriate format to aid decision making.
 
 **Diagram:**
 
-<img src="media/image3.png" style="width:7.26772in;height:3.75in" />
-
-*Figure 3: Decision Maker Use Case*
+<figure>
+  <img src="usecase_decisionmaker.png" alt="use case" style="width:100%">
+  <figcaption>Figure 3: Decision Maker Use Case</figcaption>
+</figure>
 
 **Description:** Decision Makers are allowed to use the system for
 visualizing selected samples. The graph of a sample includes, time,
@@ -379,7 +383,7 @@ sample. Also, the reports can be exported.
             2.  The graph can be exported as an image.
         4.  If decision Maker selects “Predicted Graph”:
             1.  The system shows a bar-chart value over time that ends with predicted value.
-            1.  The graph can be exported as an image.
+            2.  The graph can be exported as an image.
 
 Performance Requirements
 ------------------------
