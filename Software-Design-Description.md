@@ -17,6 +17,7 @@
   - [Glossary](#glossary)
   - [Overview](#overview)
 - [Design Considerations](#design-considerations)
+  - [Approach](#approach)
   - [Tools Used](#tools-used)
   - [Constraints](#constraints)
   - [Assumptions and Dependencies](#assumptions-and-dependencies)
@@ -101,6 +102,15 @@ Overview
 
 Design Considerations
 =====================
+Approach
+----------
+- Data will be broken into several different categories depending on water quality parameters, location and name of the sample that was taken from a specific water source.
+- Attributes listed above that belong to each data sample will be stored in the database.
+- Decision Makers will be able to add new parameters to be entered by the Data Entry Operators.
+- The specific ML algorithm that will be used is going to be decided upon reviewing similar projects and research papers.
+- The ML algorithm that achieves the highest accuracy, precision, recall and F1 score will be used for the prediction.
+- User selected water quality parameters of a sample will be visualized as bar charts.
+
 
 Tools Used
 ----------
