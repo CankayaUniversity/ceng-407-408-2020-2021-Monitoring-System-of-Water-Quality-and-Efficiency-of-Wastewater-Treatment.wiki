@@ -76,6 +76,7 @@ functionalities and meanings.
 Glossary
 --------
 
+|            |                                                |
 |------------|------------------------------------------------|
 | The Agency | The Ministry of Environment and Urban Planning |
 | WQPMS      | Water Quality Prediction and Monitoring System |
@@ -132,15 +133,19 @@ Architecture
 Software Architecture
 ---------------------
 
-<img src="media/image11.png" style="width:6.26042in;height:3.96875in" />
+<figure>
+  <img src="sdd_images/sw_arch.png" alt="Software Architecture" style="width:100%">
+  <figcaption>Figure 1: Software Architecture</figcaption>
+</figure>
 
-*Figure 1: Software Architecture*
 
 Hardware Architecture
 ---------------------
 
-<img src="media/image6.jpg" style="width:7.16667in;height:3.65625in" />
-*Figure 2: Hardware Architecture*
+<figure>
+  <img src="sdd_images/hw_arch.jpg" alt="Hardware Architecture" style="width:100%">
+  <figcaption>Figure 2: Hardware Architecture</figcaption>
+</figure>
 
 System Interfaces
 =================
@@ -183,15 +188,17 @@ administrator. Therefore, there is no “Create a User” button. The logo
 and the name of the system which is “Water Quality Prediction and
 Monitoring System” is shown in the login page top of the input boxes.
 
-<img src="media/image1.png" style="width:5.72917in;height:6.5625in" />
-
-*Figure 3: Login Page*
+<figure>
+  <img src="sdd_images/login_page.png" alt="login page screenshot" style="width:100%">
+  <figcaption>Figure 3: Login Page</figcaption>
+</figure>
 
 ### Decision Maker 
 
-<img src="media/image2.png" style="width:7.26772in;height:4.43056in" />
-
-*Figure 4: Decision Maker Page After Successful Login*
+<figure>
+  <img src="sdd_images/decision_maker_page.png" alt="Decision Maker screenshot" style="width:100%">
+  <figcaption>Figure 4: Decision Maker Page After Successful Login</figcaption>
+</figure>
 
 Decision Maker page is a single page that has 3 parts. Nav-bar, Search
 Box, Graph box.
@@ -234,9 +241,10 @@ or table as an image.
 
 ### Data Entry Operator
 
-<img src="media/image5.png" style="width:7.26772in;height:4.55556in" />
-
-*Figure 5: Data Entry Operator Page With Selected “River” to Enter Data*
+<figure>
+  <img src="sdd_images/deo_page.png" alt="DEO screenshot" style="width:100%">
+  <figcaption>Figure 5: Data Entry Operator Page With Selected “River” to Enter Data</figcaption>
+</figure>
 
 The Data Entry Operator page is also a single page with 3 parts.
 Nav-bar, Water Source Selection, Data Entry Box. After the Data Entry
@@ -286,8 +294,10 @@ Use Cases
 
 **Diagram:**
 
-*Figure 6 : Management System Use Case
-Diagram*<img src="media/image4.png" style="width:6.00516in;height:5.16479in" />
+<figure>
+  <img src="sdd_images/man_usecase.png" alt="Management Use Case" style="width:100%">
+  <figcaption>Figure 6: Management System Use Case Diagram</figcaption>
+</figure>
 
 **Brief Description:**
 
@@ -315,9 +325,10 @@ delete users and manage user permissions.
 
 **Diagram:**
 
-<img src="media/image7.png" style="width:7.26772in;height:5.45833in" />
-
-*Figure 7 : Data Entry System Use Case Diagram*
+<figure>
+  <img src="sdd_images/deo_usecase.png" alt="Data Entry Use Case" style="width:100%">
+  <figcaption>Figure 7: Data Entry System Use Case Diagram</figcaption>
+</figure>
 
 **Brief Description:**
 
@@ -338,24 +349,19 @@ they can only enter data in appropriate format to aid decision making.
 **Use case:**
 
 - Visualize Data
-
     - Show Graph
-
         - Export
-
     - Show Table
-
         - Export
-
     - Show Predicted Graph
-
         - Export
 
 **Diagram:**
 
-<img src="media/image9.png" style="width:7.26772in;height:3.75in" />
-
-*Figure 8: Decision Maker Use Case*
+<figure>
+  <img src="sdd_images/decision_usecase.png" alt="Decision Maker Use Case" style="width:100%">
+  <figcaption>Figure 8: Decision Maker Use Case</figcaption>
+</figure>
 
 **Description:** Decision Makers are allowed to use the system for
 visualizing selected samples. The graph of a sample includes, time,
@@ -385,21 +391,27 @@ Sequence Diagrams
 
 ###  Administrator Scenario Sequence Diagram
 
-<img src="media/image3.png" style="width:7.26772in;height:6.375in" />
+<figure>
+  <img src="sdd_images/admin_sequence.png" alt="Administrator Scenario Sequence Diagram" style="width:100%">
+  <figcaption>Figure 9: Administrator Scenario Sequence Diagram</figcaption>
+</figure>
 
-> *Figure 9: Administrator Scenario Sequence Diagram*
 
 ### Monitoring Scenario Sequence Diagram
 
-<img src="media/image8.png" style="width:7.26772in;height:6.29167in" />
+<figure>
+  <img src="sdd_images/monitoring_sequence.png" alt="Monitoring Scenario Sequence Diagram" style="width:100%">
+  <figcaption>Figure 10: Monitoring Scenario Sequence Diagram</figcaption>
+</figure>
 
-*Figure 10: Monitoring Scenario Sequence Diagram*
 
 ### Data Entry Scenario Sequence Diagram
 
-<img src="media/image10.png" style="width:7.68173in;height:5.8441in" />
+<figure>
+  <img src="sdd_images/deo_sequence.png" alt="Data Entry Scenario Sequence Diagram" style="width:100%">
+  <figcaption>Figure 11: Data Entry Scenario Sequence Diagram</figcaption>
+</figure>
 
-*Figure 11: Data Entry Scenario Sequence Diagram*
 
 Database Design
 ===============
@@ -461,7 +473,11 @@ Table Definitions
 ER Diagram
 ----------
 
-<img src="media/image12.png" style="width:7.26772in;height:3.69444in" />
+<figure>
+  <img src="sdd_images/er_diagram.png" alt="ER Diagram" style="width:100%">
+  <figcaption>Figure 12: ER Diagram</figcaption>
+</figure>
+
 
 References
 ==========
