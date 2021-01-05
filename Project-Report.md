@@ -1,4 +1,4 @@
-<img src="media/cankaya.png" style="width:1.5625in;height:1.5625in" />
+<img src="cankaya.png" style="100%" />
 
 **ÇANKAYA UNIVERSITY**
 
@@ -207,7 +207,7 @@ higher prediction precision, stronger learning, and generalization
 ability compared to BPNN and Elman NN [7].
 
 <figure>
-  <img src="media/image1.png" style="width:100%">
+  <img src="literaturefig1.png" style="width:100%">
   <figcaption>Figure 1.1: WNN compared to BPNN, Elman NN, and Actual Data. WNN fitted the actual data better than other algorithms. (x axis: time in minutes and seconds, y axis: Predicted dissolved oxygen mg/L)[7]</figcaption>
 </figure>
 
@@ -600,7 +600,7 @@ There are no external communication interfaces needed.
 **Diagram:**
 
 <figure>
-  <img src="media/image7.png" style="width:100%">
+  <img src="usecase_admin.png" style="width:100%">
   <figcaption>Figure 2.1 : Management System Use Case Diagram</figcaption>
 </figure>
 
@@ -638,7 +638,7 @@ able to add and delete users and manage user permissions.
 **Diagram:**
 
 <figure>
-  <img src="media/image14.png" style="width:100%">
+  <img src="usecase_dataentryoperator.png" style="width:100%">
   <figcaption>Figure 2.2 : Data Entry System Use Case Diagram</figcaption>
 </figure>
 
@@ -681,7 +681,7 @@ they can only enter data in appropriate format to aid decision making.
 **Diagram:**
 
 <figure>
-  <img src="media/image15.png" style="width:100%">
+  <img src="usecase_decisionmaker.png" style="width:100%">
   <figcaption>Figure 2.3: Decision Maker Use Case</figcaption>
 </figure>
 
@@ -864,14 +864,14 @@ Architecture
 ### Software Architecture
 
 <figure>
-  <img src="media/image16.png" style="width:100%">
+  <img src="sdd_images/sw_arch.png" style="width:100%">
   <figcaption>Figure 3.1: Software Architecture</figcaption>
 </figure>
 
 ### Hardware Architecture
 
 <figure>
-  <img src="media/image4.jpg" style="width:100%">
+  <img src="sdd_images/hw_arch.jpg" style="width:100%">
   <figcaption>Figure 3.2: Hardware Architecture</figcaption>
 </figure>
 
@@ -915,14 +915,14 @@ and the name of the system which is “Water Quality Prediction and
 Monitoring System” is shown in the login page top of the input boxes.
 
 <figure>
-  <img src="media/image12.png" style="width:100%">
+  <img src="sdd_images/login_page.png" style="width:100%">
   <figcaption>Figure 3.3: Login Page</figcaption>
 </figure>
 
 #### Decision Maker 
 
 <figure>
-  <img src="media/image2.png" style="width:100%">
+  <img src="sdd_images/decision_maker_page.png" style="width:100%">
   <figcaption>Figure 3.4: Decision Maker Page After Successful Login</figcaption>
 </figure>
 
@@ -968,7 +968,7 @@ or table as an image.
 #### Data Entry Operator
 
 <figure>
-  <img src="media/image10.png" style="width:100%">
+  <img src="sdd_images/deo_page.png" style="width:100%">
   <figcaption>Figure 3.5: Data Entry Operator Page With Selected “River” to Enter Data</figcaption>
 </figure>
 
@@ -1023,7 +1023,7 @@ Process Design
 **Diagram:**
 
 <figure>
-  <img src="media/image6.png" style="width:100%">
+  <img src="sdd_images/man_usecase.png" style="width:100%">
   <figcaption>Figure 3.6 : Management System Use Case Diagram</figcaption>
 </figure>
 
@@ -1061,7 +1061,7 @@ able to add and delete users and manage user permissions.
 **Diagram:**
 
 <figure>
-  <img src="media/image11.png" style="width:100%">
+  <img src="sdd_images/deo_usecase.png" style="width:100%">
   <figcaption>Figure 3.7: Data Entry System Use Case Diagram</figcaption>
 </figure>
 
@@ -1104,7 +1104,7 @@ they can only enter data in appropriate format to aid decision making.
 **Diagram:**
 
 <figure>
-  <img src="media/image3.png" style="width:100%">
+  <img src="sdd_images/decision_usecase.png" style="width:100%">
   <figcaption>Figure 3.8: Decision Maker Use Case</figcaption>
 </figure>
 
@@ -1149,21 +1149,21 @@ sample. Also, the reports can be exported.
 ####  Administrator Scenario Sequence Diagram
 
 <figure>
-  <img src="media/image5.png" style="width:100%">
+  <img src="sdd_images/admin_sequence.png" style="width:100%">
   <figcaption>Figure 3.9: Administrator Scenario Sequence Diagram</figcaption>
 </figure>
 
 #### Monitoring Scenario Sequence Diagram
 
 <figure>
-  <img src="media/image8.png" style="width:100%">
+  <img src="sdd_images/monitoring_sequence.png" style="width:100%">
   <figcaption>Figure 3.10: Monitoring Scenario Sequence Diagram</figcaption>
 </figure>
 
 #### Data Entry Scenario Sequence Diagram
 
 <figure>
-  <img src="media/image9.png" style="width:100%">
+  <img src="sdd_images/deo_sequence.png" style="width:100%">
   <figcaption>Figure 3.11: Data Entry Scenario Sequence Diagram</figcaption>
 </figure>
 
@@ -1226,7 +1226,7 @@ their respective table definition sections.
 ### ER Diagram
 
 <figure>
-  <img src="media/image17.png" style="width:100%">
+  <img src="sdd_images/er_diagram.png" style="width:100%">
   <figcaption>Figure 3.12: ER Diagram</figcaption>
 </figure>
 
