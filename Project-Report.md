@@ -1,3 +1,5 @@
+*PDF Link*: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Monitoring-System-of-Water-Quality-and-Efficiency-of-Wastewater-Treatment/blob/main/Documents/Project%20Report%20-%20CENG407.pdf
+
 <img src="cankaya.png" style="100%" />
 
 **ÇANKAYA UNIVERSITY**
