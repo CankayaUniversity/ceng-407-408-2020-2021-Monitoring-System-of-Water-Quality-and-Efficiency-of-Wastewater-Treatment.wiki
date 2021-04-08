@@ -122,7 +122,7 @@ users. The types are the administrator, decision-maker, and the data
 entry operator.
 
 The administrator will be able to add users, remove users, and update
-permissions of a user.
+permissions of a user.Administrators may add new location information for “Data Entry Operators” may enter the values of newly added locations. Also, they might be able to change the current value of previously entered data.
 
 The data entry operator will be able to enter new water quality readings
 to the system, but will not be able to see past readings.
@@ -226,7 +226,7 @@ The users must use the latest version of the Google Chrome web browser to be abl
 Requirements Specification
 ==========================
 
-- Data entry operators must have connected to the internet.
+- Users must have connected to the internet.
 
 - The system should be able to be opened by a web-browser.
 
@@ -284,6 +284,8 @@ Functional Requirements
 
 - Manage User Permissions
 
+- Update Data
+
 **Diagram:**
 
 <figure>
@@ -309,6 +311,15 @@ delete users and manage user permissions.
         group or decision makers group.
 
 4.  Administrators can delete users.
+
+5. Administrators may update data.
+
+    1.  Administrators may add new locations.
+
+    2.  Administrators may change the existing values.
+
+    3.  Administrators may add delete the locations.
+
 
 ### Data Entry Operator Use Case
 
@@ -375,15 +386,18 @@ sample. Also, the reports can be exported.
 2.  The decision maker can select Visualize Data.
     1.  The decision maker can choose parameters to see the graph.
         1.  These parameters can be a place, time and value.
-        2.  If Decision Maker selects “Graph”:
+        2.  If Decision Maker selects “Bar”:
             1.  The system shows a bar-chart value over time.
-            2.  The graph can be exported as an image.
-        3.  If decision Maker selects “Table”:
+            2.  The graph can be exported as an image or pdf.
+        3.  If Decision Maker selects “Line”:
+            1.  The system shows a line-chart value over time.
+            2.  The graph can be exported as an image or pdf.
+        4.  If decision Maker selects “Table”:
             1.  The system shows a table of selected place and time.
-            2.  The graph can be exported as an image.
-        4.  If decision Maker selects “Predicted Graph”:
+            2.  The graph can be exported as an image or pdf.
+        5.  If decision Maker selects “Predicted Graph”:
             1.  The system shows a bar-chart value over time that ends with predicted value.
-            2.  The graph can be exported as an image.
+            2.  The graph can be exported as an image or pdf.
 
 Performance Requirements
 ------------------------
