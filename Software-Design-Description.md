@@ -153,7 +153,7 @@ Hardware Architecture
 ---------------------
 
 <figure>
-  <img src="sdd_images/hw_arch.jpg" alt="Hardware Architecture" style="width:100%">
+  <img src="sdd_images/hw_arch.png" alt="Hardware Architecture" style="width:100%">
   <figcaption>Figure 2: Hardware Architecture</figcaption>
 </figure>
 
@@ -206,7 +206,7 @@ Monitoring System” is shown in the login page top of the input boxes.
 ### Decision Maker 
 
 <figure>
-  <img src="sdd_images/decision_maker_page.png" alt="Decision Maker screenshot" style="width:100%">
+  <img src="sdd_images/decision_maker_page.jpg" alt="Decision Maker screenshot" style="width:100%">
   <figcaption>Figure 4: Decision Maker Page After Successful Login</figcaption>
 </figure>
 
