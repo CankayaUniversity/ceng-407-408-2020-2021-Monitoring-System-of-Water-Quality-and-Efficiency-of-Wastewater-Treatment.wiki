@@ -214,7 +214,7 @@ Monitoring System” is shown in the login page top of the input boxes.
 
 Decision Maker page is a single page that has 3 parts. Nav-bar, Search container, Graph container.
 
-First part is the nav-bar at the top of the page. There are the logo and “WQMP” on the left of the nav-bar and when clicked, it should clear the search container, graphs and return the welcome page as shown in figure 1. On the right of the nav-bar there is a button “Log out”. When clicked the system should return to the login page and the user should be logged out. Between logo and the logout button there are 4 water source types. After selecting one of the water types, search container will show up. Each one of the dropdown list options should be part of the selected water type. 
+First part is the nav-bar at the top of the page. There are the logo and “WQMP” on the left of the nav-bar and when clicked, it should clear the search container, graphs and return the welcome page as shown in figure 4. On the right of the nav-bar there is a button “Log out”. When clicked the system should return to the login page and the user should be logged out. Between logo and the logout button there are 4 water source types. After selecting one of the water types, search container will show up. Each one of the dropdown list options should be part of the selected water type. 
 
 The second part is the search box between the nav-bar and the graph box. In order to see the graph, table or the predicted value, decision makers must select the water source, region, location, value and the year. 
 
