@@ -24,6 +24,7 @@ Installation without Docker is not recommended, as interfacing the Django develo
 Steps to install and run the backend is as follows:
 - Install [Python 3.8+](https://www.python.org/downloads/)
 - Create a virtual environment and activate it. See detailed instructions [here](https://rasulkireev.com/django-venv/) [(archive link)](https://archive.is/V6ZG3). (This is optional if never installed Python libraries before)
+- Launch a linux terminal and run `cd /source/backend/` to change the working directory to backend folder.
 - Install the dependencies, listed in `requirements.txt`, by executing `pip install -r requirements.txt`.
 - To run the server run `py manage.py runserver` command.
 
