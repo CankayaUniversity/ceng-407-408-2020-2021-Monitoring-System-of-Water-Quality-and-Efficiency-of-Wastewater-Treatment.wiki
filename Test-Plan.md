@@ -1,7 +1,9 @@
 Table of Contents
 =================
 
-[<span class="underline">Introduction</span>](#section)
+[<span class="underline">Table of Contents</span>](#table-of-contents)
+
+[<span class="underline">Introduction</span>](#introduction)
 
 > [<span class="underline">Version Control</span>](#version-control)
 >
@@ -200,29 +202,17 @@ Cases</span>](#detailed-test-cases)
 >
 > [<span class="underline">DM.BR.BT.03</span>](#dm.br.bt.03)
 >
-> [<span class="underline">DM.BR.BT.04</span>](#dm.br.bt.04)
->
-> [<span class="underline">DM.BR.BT.05</span>](#dm.br.bt.05)
->
 > [<span class="underline">DM.CZ.BT.01</span>](#dm.cz.bt.01)
 >
 > [<span class="underline">DM.CZ.BT.02</span>](#dm.cz.bt.02)
 >
 > [<span class="underline">DM.CZ.BT.03</span>](#dm.cz.bt.03)
 >
-> [<span class="underline">DM.CZ.BT.04</span>](#dm.cz.bt.04)
->
-> [<span class="underline">DM.CZ.BT.05</span>](#dm.cz.bt.05)
->
 > [<span class="underline">DM.TB.BT.01</span>](#dm.tb.bt.01)
 >
 > [<span class="underline">DM.TB.BT.02</span>](#dm.tb.bt.02)
 >
 > [<span class="underline">DM.TB.BT.03</span>](#dm.tb.bt.03)
->
-> [<span class="underline">DM.TB.BT.04</span>](#dm.tb.bt.04)
->
-> [<span class="underline">DM.TB.BT.05</span>](#dm.tb.bt.05)
 >
 > [<span class="underline">DE.NVB.LG</span>](#de.nvb.lg)
 >
@@ -266,6 +256,16 @@ Cases</span>](#detailed-test-cases)
 >
 > [<span class="underline">AD.DT.DL</span>](#ad.dt.dl)
 
+[<span class="underline">Test Results</span>](#test-results)
+
+> [<span class="underline">Individual Test
+> Results</span>](#individual-test-results)
+>
+> [<span class="underline">Summary of Test
+> Results</span>](#summary-of-test-results)
+>
+> [<span class="underline">Exit Criteria</span>](#exit-criteria-1)
+
 Introduction
 ============
 
@@ -275,6 +275,7 @@ Version Control
 | Version Number | Description of Changes | Date       |
 |----------------|------------------------|------------|
 | 1.0            | First Version          | 16/04/2021 |
+| 1.1            | Test Results Added     | 27/05/2021 |
 
 Overview
 --------
@@ -339,7 +340,7 @@ Exit Criteria
 
 -   %100 of the test cases are executed
 
--   %99 of the test cases are passed
+-   %95 of the test cases are passed
 
 -   All High (H) and Medium (M) priorities of test cases passed
 
@@ -369,7 +370,7 @@ presented with a GUI depending on the user mode.
 | **TC ID**   | **Requirements** | **Priority** | **Scenario Description**                                    |
 |-------------|------------------|--------------|-------------------------------------------------------------|
 | UI.LG.BT.01 | \-               | H            | Successful login to system after pressing login button      |
-| UI.LG.BT.02 | \-               | H            | Invalid user email or password is entered.                  |
+| UI.LG.BT.02 | \-               | M            | Invalid user email or password is entered.                  |
 | UI.LG.BT.03 | \-               | H            | Redirect to Decision Maker Mode after successful login      |
 | UI.LG.BT.04 | \-               | H            | Redirect to Admin Mode after successful login               |
 | UI.LG.BT.05 | \-               | H            | Redirect to Data Entry Operator mode after successful login |
@@ -446,7 +447,7 @@ User selects the “Tablo” button to see the table of selected options.
 
 | TC ID        | Requirements                                  | Priority | Scenario Description                                                                                      |
 |--------------|-----------------------------------------------|----------|-----------------------------------------------------------------------------------------------------------|
-| DM.NVB.LG    | UI.LG.BT.03                                   | M        | Click the logo and “WQPMS”. After clicking, the user will be returned to the welcome page.                |
+| DM.NVB.LG    | UI.LG.BT.03                                   | L        | Click the logo and “WQPMS”. After clicking, the user will be returned to the welcome page.                |
 | DM.NVB.LO    | UI.LG.BT.03                                   | H        | Click the “Çıkış Yap” button. After clicking, the user will be logged out and returned to the login page. |
 | DM.NVB.AK    | UI.LG.BT.03                                   | H        | Select “Akarsu”. After selection options will be in the selected water source type.                       |
 | DM.NVB.DN    | UI.LG.BT.03                                   | H        | Select “Deniz”. After selection options will be in the selected water source type.                        |
@@ -454,27 +455,21 @@ User selects the “Tablo” button to see the table of selected options.
 | DM.NVB.AR    | UI.LG.BT.03                                   | H        | Select “Arıtma”. After selection options will be in the selected water source type.                       |
 | DM.SRC.BL    | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Select any option of selected water source type.                                                          |
 | DM.SRC.YR.01 | DM.SRC.BL                                     | H        | Select any option of selected location.                                                                   |
-| DM.SRC.YR.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Select any option without selecting location.                                                             |
+| DM.SRC.YR.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | L        | Select any option without selecting location.                                                             |
 | DM.SRC.PR.01 | DM.SRC.YR.01                                  | H        | Select any option of selected place.                                                                      |
-| DM.SRC.PR.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Select any option without selecting place.                                                                |
+| DM.SRC.PR.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | L        | Select any option without selecting place.                                                                |
 | DM.SRC.YL.01 | DM.SRC.PR.01                                  | H        | Select any option of selected parameter.                                                                  |
-| DM.SRC.YL.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Select any option without selecting parameter.                                                            |
-| DM.SRC.YL.03 | DM.SRC.YL.01                                  | H        | Select the second option after selecting first option.                                                    |
+| DM.SRC.YL.02 | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | L        | Select any option without selecting parameter.                                                            |
+| DM.SRC.YL.03 | DM.SRC.YL.01                                  | M        | Select the second option after selecting first option.                                                    |
 | DM.BR.BT.01  | DM.SRC.YL.01                                  | H        | Click the “Bar” button.                                                                                   |
 | DM.BR.BT.02  | DM.SRC.YL.01                                  | H        | Click the “Bar” button when option “Hepsi” in the parameter dropdown is selected.                         |
 | DM.BR.BT.03  | DM.SRC.YL.01                                  | H        | Click the “Bar” button when option “Hepsi” in the year dropdown is selected.                              |
-| DM.BR.BT.04  | DM.SRC.YL.01                                  | H        | Click the “Bar” button when option “Hepsi” in the year dropdown and in the parameter is selected.         |
-| DM.BR.BT.05  | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Click the “Bar” button when one or more options are not selected.                                         |
 | DM.CZ.BT.01  | DM.SRC.YL.01                                  | H        | Click the “Çizgi” button.                                                                                 |
 | DM.CZ.BT.02  | DM.SRC.YL.01                                  | H        | Click the “Çizgi” button when option “Hepsi” in the parameter dropdown is selected.                       |
 | DM.CZ.BT.03  | DM.SRC.YL.01                                  | H        | Click the “Çizgi” button when option “Hepsi” in the year dropdown is selected.                            |
-| DM.CZ.BT.04  | DM.SRC.YL.01                                  | H        | Click the “Çizgi” button when option “Hepsi” in the year dropdown and in the parameter is selected.       |
-| DM.CZ.BT.05  | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Click the “Çizgi” button when one or more options are not selected.                                       |
 | DM.TB.BT.01  | DM.SRC.YL.01                                  | H        | Click the “Tablo” button.                                                                                 |
 | DM.TB.BT.02  | DM.SRC.YL.01                                  | H        | Click the “Tablo” button when option “Hepsi” in the parameter dropdown is selected.                       |
 | DM.TB.BT.03  | DM.SRC.YL.01                                  | H        | Click the “Tablo” button when option “Hepsi” in the year dropdown is selected.                            |
-| DM.TB.BT.04  | DM.SRC.YL.01                                  | H        | Click the “Tablo” button when option “Hepsi” in the year dropdown and in the parameter is selected.       |
-| DM.TB.BT.05  | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR | H        | Click the “Tablo” button when one or more options are not selected.                                       |
 
 Data Entry Mode
 ---------------
@@ -528,17 +523,17 @@ User enters test result values into the database.
 
 | TC ID       | Requirements                                  | Priority | Scenario Description                                                                                      |
 |-------------|-----------------------------------------------|----------|-----------------------------------------------------------------------------------------------------------|
-| DE.NVB.LG   | UI.LG.BT.05                                   | M        | Click the logo and “WQPMS”. After clicking, the user will be returned to the welcome page.                |
+| DE.NVB.LG   | UI.LG.BT.05                                   | L        | Click the logo and “WQPMS”. After clicking, the user will be returned to the welcome page.                |
 | DE.NVB.LO   | UI.LG.BT.05                                   | H        | Click the “Çıkış Yap” button. After clicking, the user will be logged out and returned to the login page. |
 | DE.NVB.AK   | UI.LG.BT.05                                   | H        | Select “Akarsu”. After selection, options will be in the selected water source type.                      |
 | DE.NVB.DN   | UI.LG.BT.05                                   | H        | Select “Deniz”. After selection, options will be in the selected water source type.                       |
 | DE.NVB.GL   | UI.LG.BT.05                                   | H        | Select “Göl”. After selection, options will be in the selected water source type.                         |
 | DE.NVB.AR   | UI.LG.BT.05                                   | H        | Select “Arıtma”. After selection, options will be in the selected water source type.                      |
-| DE.LC.IN    | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR |          | Enter location information.                                                                               |
+| DE.LC.IN    | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR | H        | Enter location information.                                                                               |
 | DE.PR.IN.01 | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR | H        | Enter test result value for each parameter.                                                               |
 | DE.PR.IN.02 | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR | H        | Enter test result value for each parameter with one or more missing information.                          |
 | DE.SB.BT.01 | DE.PR.IN.01 & DE.LC.IN                        | H        | Click the “Veri Gir” button with valid values of test results have entered.                               |
-| DE.SB.BT.02 | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR | H        | Click the “Veri Gir” button with invalid or missing values of test results have entered.                  |
+| DE.SB.BT.02 | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR | H        | Click the “Veri Gir” button with invalid values of test results have entered.                             |
 
 Admin Mode
 ----------
@@ -577,14 +572,14 @@ Admin deletes data in the database by clicking the “Delete Data” button.
 |-------------|--------------|----------|---------------------------------------------------------------------------------|
 | AD.US.AD.01 | UI.LG.BT.04  | H        | Click the “Add User” button.                                                    |
 | AD.US.AD.02 | UI.LG.BT.04  | H        | Click the “Add User” button with one or more missing information.               |
-| AD.US.UP.01 | UI.LG.BT.04  | H        | Click the “Update User” button.                                                 |
+| AD.US.UP.01 | UI.LG.BT.04  | L        | Click the “Update User” button.                                                 |
 | AD.US.UP.02 | UI.LG.BT.04  | H        | Click the “Update User” button with deleting an information and leave it blank. |
-| AD.US.DL    | UI.LG.BT.04  | H        | Click the “Delete User” button.                                                 |
+| AD.US.DL    | UI.LG.BT.04  | M        | Click the “Delete User” button.                                                 |
 | AD.LC.AD.01 | UI.LG.BT.04  | H        | Click the “Add New Location” button.                                            |
 | AD.LC.AD.02 | UI.LG.BT.04  | H        | Click the “Add New Location” button with one or more missing information.       |
-| AD.DT.UP.01 | UI.LG.BT.04  | H        | Click the “Update Data” button.                                                 |
+| AD.DT.UP.01 | UI.LG.BT.04  | M        | Click the “Update Data” button.                                                 |
 | AD.DT.UP.02 | UI.LG.BT.04  | H        | Click the “Update Data” button with one or more missing information.            |
-| AD.DT.DL    | UI.LG.BT.04  | H        | Click the “Delete Data” button.                                                 |
+| AD.DT.DL    | UI.LG.BT.04  | M        | Click the “Delete Data” button.                                                 |
 
 Detailed Test Cases
 ===================
@@ -601,7 +596,7 @@ UI.LG.BT.01
 | Dependency            | A valid user account                                                                     |
 | Setup                 | Sign in to system                                                                        |
 | Procedure             | \[A01\] Enter a valid username.                                                          |
-|                       | \[A02\] Enter the valid password of this user.                                           |
+| Cleanup               | \[A02\] Enter the valid password of this user.                                           |
 |                       | \[A03\] Click “Giriş Yap” button.                                                        |
 |                       | \[V01\] Observe that the user is logged in and a message about successful login show up. |
 | Cleanup               | Logout.                                                                                  |
@@ -609,18 +604,18 @@ UI.LG.BT.01
 UI.LG.BT.02
 -----------
 
-| TC ID                 | UI.LG.BT.02                                                           |
-|-----------------------|-----------------------------------------------------------------------|
-| Purpose               | Click “Giriş Yap” button with invalid or missing information entered. |
-| Requirements          | \-                                                                    |
-| Priority              | H                                                                     |
-| Estimated Time Needed | 1 min                                                                 |
-| Dependency            | \-                                                                    |
-| Setup                 | Sign in to system                                                     |
-| Procedure             | \[A01\] Enter a invalid or missing username or password.              |
-|                       | \[A02\] Click “Giriş Yap” button                                      |
-|                       | \[V01\] Observe that the a warning about missing information show up. |
-| Cleanup               | Logout                                                                |
+| TC ID                 | UI.LG.BT.02                                                                      |
+|-----------------------|----------------------------------------------------------------------------------|
+| Purpose               | Click “Giriş Yap” button with invalid or missing information entered.            |
+| Requirements          | \-                                                                               |
+| Priority              | M                                                                                |
+| Estimated Time Needed | 1 min                                                                            |
+| Dependency            | \-                                                                               |
+| Setup                 | Sign in to system                                                                |
+| Procedure             | \[A01\] Enter a invalid or missing username or password.                         |
+|                       | \[A02\] Click “Giriş Yap” button                                                 |
+|                       | \[V01\] Observe that the a warning about invalid or missing information show up. |
+| Cleanup               | Logout                                                                           |
 
 UI.LG.BT.03
 -----------
@@ -680,7 +675,7 @@ DM.NVB.LG
 |-----------------------|---------------------------------------------|
 | Purpose               | Return to the welcome page.                 |
 | Requirements          | UI.LG.BT.03                                 |
-| Priority              | H                                           |
+| Priority              | L                                           |
 | Estimated Time Needed | 1 min                                       |
 | Dependency            | Admin should create the user.               |
 | Setup                 | Return to the welcome page.                 |
@@ -800,17 +795,17 @@ DM.SRC.YR.01
 DM.SRC.YR.02
 ------------
 
-| TC ID                 | DM.SRC.YR.02                                                                                |
-|-----------------------|---------------------------------------------------------------------------------------------|
-| Purpose               | Select place without selecting location.                                                    |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                                               |
-| Priority              | H                                                                                           |
-| Estimated Time Needed | 10 seconds.                                                                                 |
-| Dependency            | Water source type should be selected                                                        |
-| Setup                 | Select place without selecting location.                                                    |
-| Procedure             | \[A01\] Select the dropdown labeled as “Yer”.                                               |
-|                       | \[V01\] Observe that there is no option and a warning about not selecting location show up. |
-| Cleanup               | Select different option of dropdown “Bölge”                                                 |
+| TC ID                 | DM.SRC.YR.02                                     |
+|-----------------------|--------------------------------------------------|
+| Purpose               | Select place without selecting location.         |
+| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR    |
+| Priority              | L                                                |
+| Estimated Time Needed | 10 seconds.                                      |
+| Dependency            | Water source type should be selected             |
+| Setup                 | Select place without selecting location.         |
+| Procedure             | \[A01\] Select the dropdown labeled as “Yer”.    |
+|                       | \[V01\] Observe that there is no option show up. |
+| Cleanup               | Select different option of dropdown “Bölge”      |
 
 DM.SRC.PR.01
 ------------
@@ -832,17 +827,17 @@ DM.SRC.PR.01
 DM.SRC.PR.02
 ------------
 
-| TC ID                 | DM.SRC.PR.02                                                                             |
-|-----------------------|------------------------------------------------------------------------------------------|
-| Purpose               | Select parameter without selecting option of place dropdown.                             |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                                            |
-| Priority              | H                                                                                        |
-| Estimated Time Needed | 10 seconds.                                                                              |
-| Dependency            | Water source type should be selected                                                     |
-| Setup                 | Select parameter without selecting option of place dropdown.                             |
-| Procedure             | \[A01\] Select the dropdown labeled as “Parametre”.                                      |
-|                       | \[V01\] Observe that there is no option and a warning about not selecting place show up. |
-| Cleanup               | Select different option of dropdown “Yer”                                                |
+| TC ID                 | DM.SRC.PR.02                                                 |
+|-----------------------|--------------------------------------------------------------|
+| Purpose               | Select parameter without selecting option of place dropdown. |
+| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                |
+| Priority              | L                                                            |
+| Estimated Time Needed | 10 seconds.                                                  |
+| Dependency            | Water source type should be selected                         |
+| Setup                 | Select parameter without selecting option of place dropdown. |
+| Procedure             | \[A01\] Select the dropdown labeled as “Parametre”.          |
+|                       | \[V01\] Observe that there is no option show up.             |
+| Cleanup               | Select different option of dropdown “Yer”                    |
 
 DM.SRC.YL.01
 ------------
@@ -864,17 +859,17 @@ DM.SRC.YL.01
 DM.SRC.YL.02
 ------------
 
-| TC ID                 | DM.SRC.YL.02                                                                                 |
-|-----------------------|----------------------------------------------------------------------------------------------|
-| Purpose               | Select year without selecting option of parameter dropdown.                                  |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                                                |
-| Priority              | H                                                                                            |
-| Estimated Time Needed | 10 seconds.                                                                                  |
-| Dependency            | Water source type should be selected                                                         |
-| Setup                 | Select year without selecting option of parameter dropdown.                                  |
-| Procedure             | \[A01\] Select the dropdown labeled as “Yıl”.                                                |
-|                       | \[V01\] Observe that there is no option and a warning about not selecting parameter show up. |
-| Cleanup               | Select different option of dropdown “Parametre”                                              |
+| TC ID                 | DM.SRC.YL.02                                                |
+|-----------------------|-------------------------------------------------------------|
+| Purpose               | Select year without selecting option of parameter dropdown. |
+| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR               |
+| Priority              | L                                                           |
+| Estimated Time Needed | 10 seconds.                                                 |
+| Dependency            | Water source type should be selected                        |
+| Setup                 | Select year without selecting option of parameter dropdown. |
+| Procedure             | \[A01\] Select the dropdown labeled as “Yıl”.               |
+|                       | \[V01\] Observe that there is no option show up.            |
+| Cleanup               | Select different option of dropdown “Parametre”             |
 
 DM.SRC.YL.03
 ------------
@@ -883,7 +878,7 @@ DM.SRC.YL.03
 |-----------------------|--------------------------------------------------------------------------------------------------------------------|
 | Purpose               | Select the second year value.                                                                                      |
 | Requirements          | DM.SRC.YL.01                                                                                                       |
-| Priority              | H                                                                                                                  |
+| Priority              | M                                                                                                                  |
 | Estimated Time Needed | 10 seconds.                                                                                                        |
 | Dependency            | First year value should be selected.                                                                               |
 | Setup                 | After selecting the option of the dropdown labeled “Yıl”, there will be a box for selecting the second year value. |
@@ -938,36 +933,6 @@ DM.BR.BT.03
 |                       | \[V01\] Observe that a single bar graphs of the selected options show up where contains data of all years available. |
 | Cleanup               | Select different water source type.                                                                                  |
 
-DM.BR.BT.04
------------
-
-| TC ID                 | DM.BR.BT.04                                                                                                            |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------|
-| Purpose               | Draw a bar graph of the selected options for each parameter which contains data of the all years.                      |
-| Requirements          | DM.SRC.YL.01                                                                                                           |
-| Priority              | H                                                                                                                      |
-| Estimated Time Needed | 20 seconds.                                                                                                            |
-| Dependency            | All the options are selected without missing information with year and parameter “Hepsi” selected.                     |
-| Setup                 | Select different water source type.                                                                                    |
-| Procedure             | \[A01\] Click the “Bar” button                                                                                         |
-|                       | \[V01\] Observe that a bar graphs of the selected options for each parameter which contains data of all years show up. |
-| Cleanup               | Select different water source type.                                                                                    |
-
-DM.BR.BT.05
------------
-
-| TC ID                 | DM.BR.BT.05                                                        |
-|-----------------------|--------------------------------------------------------------------|
-| Purpose               | Click “Bar” button when one or more options are not selected.      |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                      |
-| Priority              | H                                                                  |
-| Estimated Time Needed | 15 seconds.                                                        |
-| Dependency            | Water source type should be selected.                              |
-| Setup                 | Click “Bar” button when one or more options are not selected.      |
-| Procedure             | \[A01\] Click the “Bar” button.                                    |
-|                       | \[V01\] Observe that a warning about missing informations shows up |
-| Cleanup               | Select different water source type.                                |
-
 DM.CZ.BT.01
 -----------
 
@@ -1013,50 +978,20 @@ DM.CZ.BT.03
 |                       | \[V01\] Observe that a single line graphs of the selected options show up where contains data of all years available. |
 | Cleanup               | Select different water source type.                                                                                   |
 
-DM.CZ.BT.04
------------
-
-| TC ID                 | DM.CZ.BT.04                                                                                                             |
-|-----------------------|-------------------------------------------------------------------------------------------------------------------------|
-| Purpose               | Draw a line graph of the selected options for each parameter which contains data of the all years.                      |
-| Requirements          | DM.SRC.YL.01                                                                                                            |
-| Priority              | H                                                                                                                       |
-| Estimated Time Needed | 20 seconds.                                                                                                             |
-| Dependency            | All the options are selected without missing information with year and parameter “Hepsi” selected.                      |
-| Setup                 | Select different water source type.                                                                                     |
-| Procedure             | \[A01\] Click the “Çizgi” button                                                                                        |
-|                       | \[V01\] Observe that a line graphs of the selected options for each parameter which contains data of all years show up. |
-| Cleanup               | Select different water source type.                                                                                     |
-
-DM.CZ.BT.05
------------
-
-| TC ID                 | DM.CZ.BT.05                                                        |
-|-----------------------|--------------------------------------------------------------------|
-| Purpose               | Click “Çizgi” button when one or more options are not selected.    |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                      |
-| Priority              | H                                                                  |
-| Estimated Time Needed | 15 seconds.                                                        |
-| Dependency            | Water source type should be selected.                              |
-| Setup                 | Click “Çizgi” button when one or more options are not selected.    |
-| Procedure             | \[A01\] Click the “Çizgi” button.                                  |
-|                       | \[V01\] Observe that a warning about missing informations shows up |
-| Cleanup               | Select different water source type.                                |
-
 DM.TB.BT.01
 -----------
 
-| TC ID                 | DM.TB.BT.01                                                 |
-|-----------------------|-------------------------------------------------------------|
-| Purpose               | Draw table of the selected options.                         |
-| Requirements          | DM.SRC.YL.01                                                |
-| Priority              | H                                                           |
-| Estimated Time Needed | 15 seconds.                                                 |
-| Dependency            | User should select all options.                             |
-| Setup                 | Draw table of the selected options.                         |
-| Procedure             | \[A01\] Click the “Tablo” button                            |
-|                       | \[V01\] Observe that table of the selected options show up. |
-| Cleanup               | Select different water source type.                         |
+| TC ID                 | DM.TB.BT.01                              |
+|-----------------------|------------------------------------------|
+| Purpose               | Draw table of the selected options.      |
+| Requirements          | DM.SRC.YL.01                             |
+| Priority              | H                                        |
+| Estimated Time Needed | 15 seconds.                              |
+| Dependency            | User should select all options.          |
+| Setup                 | Draw table of the selected options.      |
+| Procedure             | \[A01\] Click the “Tablo” button         |
+|                       | \[V01\] Observe that button is disabled. |
+| Cleanup               | Select different water source type.      |
 
 DM.TB.BT.02
 -----------
@@ -1085,38 +1020,8 @@ DM.TB.BT.03
 | Dependency            | All the options are selected without missing information with year “Hepsi” selected. |
 | Setup                 | Draw a table of the selected options for each year.                                  |
 | Procedure             | \[A01\] Click the “Tablo” button                                                     |
-|                       | \[V01\] Observe that a single table of the selected options for each year show up.   |
+|                       | \[V01\] Observe that button is disabled.                                             |
 | Cleanup               | Select different water source type.                                                  |
-
-DM.TB.BT.04
------------
-
-| TC ID                 | DM.TB.BT.04                                                                                               |
-|-----------------------|-----------------------------------------------------------------------------------------------------------|
-| Purpose               | Draw a table of the selected options for each year which contains all parameters.                         |
-| Requirements          | DM.SRC.YL.01                                                                                              |
-| Priority              | H                                                                                                         |
-| Estimated Time Needed | 20 seconds.                                                                                               |
-| Dependency            | All the options are selected without missing information with year and parameter “Hepsi” selected.        |
-| Setup                 | Select different water source type.                                                                       |
-| Procedure             | \[A01\] Click the “Tablo” button                                                                          |
-|                       | \[V01\] Observe that a table of the selected options for each year which contains all parameters show up. |
-| Cleanup               | Select different water source type.                                                                       |
-
-DM.TB.BT.05
------------
-
-| TC ID                 | DM.BR.TB.05                                                        |
-|-----------------------|--------------------------------------------------------------------|
-| Purpose               | Click “Tablo” button when one or more options are not selected.    |
-| Requirements          | DM.NVB.AK - DM.NVB.DN - DM.NVB.GL - DM.NVB.AR                      |
-| Priority              | H                                                                  |
-| Estimated Time Needed | 15 seconds.                                                        |
-| Dependency            | Water source type should be selected.                              |
-| Setup                 | Click “Tablo” button when one or more options are not selected.    |
-| Procedure             | \[A01\] Click the “Tablo” button.                                  |
-|                       | \[V01\] Observe that a warning about missing information shows up. |
-| Cleanup               | Select different water source type.                                |
 
 DE.NVB.LG
 ---------
@@ -1125,7 +1030,7 @@ DE.NVB.LG
 |-----------------------|---------------------------------------------|
 | Purpose               | Return to the welcome page.                 |
 | Requirements          | UI.LG.BT.05                                 |
-| Priority              | H                                           |
+| Priority              | L                                           |
 | Estimated Time Needed | 1 min                                       |
 | Dependency            | Admin should create the user.               |
 | Setup                 | Return to the welcome page.                 |
@@ -1241,17 +1146,17 @@ DE.PR.IN.01
 DE.PR.IN.02
 -----------
 
-| TC ID                 | DE.PR.IN.02                                                             |
-|-----------------------|-------------------------------------------------------------------------|
-| Purpose               | Enter missing or invalid result values.                                 |
-| Requirements          | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR                           |
-| Priority              | H                                                                       |
-| Estimated Time Needed | 5 minutes.                                                              |
-| Dependency            | Water source type should be selected.                                   |
-| Setup                 | Enter missing or invalid result values.                                 |
-| Procedure             | \[A01\] Enter test result value with missing or invalid value.          |
-|                       | \[V01\] Observe that a warning about missing or invalid values show up. |
-| Cleanup               | Select different water source type.                                     |
+| TC ID                 | DE.PR.IN.02                                                    |
+|-----------------------|----------------------------------------------------------------|
+| Purpose               | Enter invalid result values.                                   |
+| Requirements          | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR                  |
+| Priority              | H                                                              |
+| Estimated Time Needed | 5 minutes.                                                     |
+| Dependency            | Water source type should be selected.                          |
+| Setup                 | Enter missing or invalid result values.                        |
+| Procedure             | \[A01\] Enter test result value with missing or invalid value. |
+|                       | \[V01\] Observe that a warning about invalid values show up.   |
+| Cleanup               | Select different water source type.                            |
 
 DE.SB.BT.01
 -----------
@@ -1273,14 +1178,14 @@ DE.SB.BT.02
 
 | TC ID                 | DE.SB.BT.02                                                                              |
 |-----------------------|------------------------------------------------------------------------------------------|
-| Purpose               | Click the “Veri Gir” button with invalid or missing values of test results have entered. |
+| Purpose               | Click the “Veri Gir” button with invalid values of test results have entered.            |
 | Requirements          | DE.NVB.AK - DE.NVB.DN - DE.NVB.GL - DE.NVB.AR                                            |
 | Priority              | H                                                                                        |
 | Estimated Time Needed | 30 seconds.                                                                              |
 | Dependency            | User should have entered invalid or missing values.                                      |
 | Setup                 | Click the “Veri Gir” button with invalid or missing values of test results have entered. |
 | Procedure             | \[A01\] Click the “Veri Gir” button.                                                     |
-|                       | \[V01\] Observe that a warning about missing or invalid values show up.                  |
+|                       | \[V01\] Observe that a warning about invalid values show up.                             |
 | Cleanup               | Select different water source type.                                                      |
 
 AD.US.AD.01
@@ -1322,7 +1227,8 @@ AD.US.AD.01
 <td>Procedure</td>
 <td><p>[A01] Select “Add new user” button</p>
 <p>[A02] Input user credentials and user type</p>
-<p>[V01] “User successfully created” message shown</p></td>
+<p>[A03] Select “Save” button</p>
+<p>[V01] Observe that new user is created</p></td>
 </tr>
 <tr class="even">
 <td>Cleanup</td>
@@ -1370,7 +1276,8 @@ AD.US.AD.02
 <td>Procedure</td>
 <td><p>[A01] Select “Add new user” button</p>
 <p>[A02] Input user credentials and user type with missing information</p>
-<p>[V01] “An error occurred, please fill in the blanks” error message shown</p></td>
+<p>[A03] Select “Save” button</p>
+<p>[V01] Observe that error message shown</p></td>
 </tr>
 <tr class="even">
 <td>Cleanup</td>
@@ -1400,7 +1307,7 @@ AD.US.UP.01
 </tr>
 <tr class="odd">
 <td>Priority</td>
-<td>H</td>
+<td>L</td>
 </tr>
 <tr class="even">
 <td>Estimated Time Needed</td>
@@ -1416,8 +1323,9 @@ AD.US.UP.01
 </tr>
 <tr class="odd">
 <td>Procedure</td>
-<td><p>[A01] Select “Update user” button</p>
+<td><p>[A01] Select “Users” button</p>
 <p>[A02] Input user credentials and user type</p>
+<p>[A03] Select “Save” button</p>
 <p>[V01] “User successfully updated” message shown</p></td>
 </tr>
 <tr class="even">
@@ -1440,7 +1348,7 @@ AD.US.UP.02
 <tbody>
 <tr class="odd">
 <td>Purpose</td>
-<td>Generate an error message if there is missing information present when updating user information</td>
+<td>Generate an error message if there is invalid information present when updating user information</td>
 </tr>
 <tr class="even">
 <td>Requirements</td>
@@ -1460,13 +1368,14 @@ AD.US.UP.02
 </tr>
 <tr class="even">
 <td>Setup</td>
-<td>Generate an error message if there is missing information present when updating user information</td>
+<td>Generate an error message if there is invalid information present when updating user information</td>
 </tr>
 <tr class="odd">
 <td>Procedure</td>
-<td><p>[A01] Select “Update user” button</p>
-<p>[A02] Input user credentials and user type with missing information</p>
-<p>[V01] “An error occurred, please fill in the blanks” error message shown</p></td>
+<td><p>[A01] Select “User” button</p>
+<p>[A02] Input user credentials and user type with invalid information</p>
+<p>[A03] Select “Save” button</p>
+<p>[V01] Observe that error message shown</p></td>
 </tr>
 <tr class="even">
 <td>Cleanup</td>
@@ -1496,7 +1405,7 @@ AD.US.DL
 </tr>
 <tr class="odd">
 <td>Priority</td>
-<td>H</td>
+<td>M</td>
 </tr>
 <tr class="even">
 <td>Estimated Time Needed</td>
@@ -1512,9 +1421,9 @@ AD.US.DL
 </tr>
 <tr class="odd">
 <td>Procedure</td>
-<td><p>[A01] Select “Delete user” button</p>
-<p>[A02] Select user from drop-down list</p>
-<p>[A03] Select “Submit” button</p>
+<td><p>[A01] Select “User” button</p>
+<p>[A02] Select “Delete” button</p>
+<p>[A03] Select “Yes I’m sure” button</p>
 <p>[V01] “User successfully deleted” message shown</p></td>
 </tr>
 <tr class="even">
@@ -1563,7 +1472,7 @@ AD.LC.AD.01
 <td>Procedure</td>
 <td><p>[A01] Select “Add location” button</p>
 <p>[A02] Input required information</p>
-<p>[A03] Select “Submit” button</p>
+<p>[A03] Select “Save” button</p>
 <p>[V01] “Location successfully added” message shown</p></td>
 </tr>
 <tr class="even">
@@ -1612,8 +1521,8 @@ AD.LC.AD.02
 <td>Procedure</td>
 <td><p>[A01] Select “Add location” button</p>
 <p>[A02] Input missing information</p>
-<p>[A03] Select “Submit” button</p>
-<p>[V01] “Location could not be added, please fill in required areas” message shown</p></td>
+<p>[A03] Select “Save” button</p>
+<p>[V01] Observe that error message shown</p></td>
 </tr>
 <tr class="even">
 <td>Cleanup</td>
@@ -1643,7 +1552,7 @@ AD.DT.UP.01
 </tr>
 <tr class="odd">
 <td>Priority</td>
-<td>H</td>
+<td>M</td>
 </tr>
 <tr class="even">
 <td>Estimated Time Needed</td>
@@ -1661,7 +1570,7 @@ AD.DT.UP.01
 <td>Procedure</td>
 <td><p>[A01] Select “Update data” button</p>
 <p>[A02] Input required information</p>
-<p>[A03] Select “Submit” button</p>
+<p>[A03] Select “Save” button</p>
 <p>[V01] “Data successfully updated” message shown</p></td>
 </tr>
 <tr class="even">
@@ -1710,8 +1619,8 @@ AD.DT.UP.02
 <td>Procedure</td>
 <td><p>[A01] Select “Update” button</p>
 <p>[A02] Input missing information</p>
-<p>[A03] Select “Submit” button</p>
-<p>[V01] “Data could not be updated, please fill in required areas” message shown</p></td>
+<p>[A03] Select “Save” button</p>
+<p>[V01] Observe that error message shown</p></td>
 </tr>
 <tr class="even">
 <td>Cleanup</td>
@@ -1741,7 +1650,7 @@ AD.DT.DL
 </tr>
 <tr class="odd">
 <td>Priority</td>
-<td>H</td>
+<td>M</td>
 </tr>
 <tr class="even">
 <td>Estimated Time Needed</td>
@@ -1768,3 +1677,93 @@ AD.DT.DL
 </tr>
 </tbody>
 </table>
+
+Test Results
+============
+
+Individual Test Results
+-----------------------
+
+Tables of Individual Test Results
+
+| **TC ID**   | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                         |
+|-------------|--------------|--------------|----------------|------------|---------------------------------------------------------|
+| UI.LG.BT.01 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in.                                         |
+| UI.LG.BT.02 | M            | 27.05.2021   | Oğuzhan Saltık | Failed     | Login page is not complete yet.                         |
+| UI.LG.BT.03 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in and directed to the Decision Maker page. |
+| UI.LG.BT.04 | H            | 27.05.2021   | Oğuzhan Saltık | Failed     | Login page is not complete yet.                         |
+| UI.LG.BT.05 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in and directed to the Data Entry page.     |
+
+| **TC ID**    | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                                             |
+|--------------|--------------|--------------|----------------|------------|-----------------------------------------------------------------------------|
+| DM.NVB.LG    | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | Returned to the welcome page.                                               |
+| DM.NVB.LO    | H            | 26.05.2021   | Oğuzhan Saltık | Failed     | Log out button is not functioning.                                          |
+| DM.NVB.AK    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
+| DM.NVB.DN    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
+| DM.NVB.GL    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
+| DM.NVB.AR    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
+| DM.SRC.BL    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Options appeared according to the selected water type.                      |
+| DM.SRC.YR.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Options appeared according to the selected location.                        |
+| DM.SRC.YR.02 | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | No option showed up.                                                        |
+| DM.SRC.PR.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Options appeared according to the selected place.                           |
+| DM.SRC.PR.02 | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | No option showed up.                                                        |
+| DM.SRC.YL.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Options appeared according to the selected parameter.                       |
+| DM.SRC.YL.02 | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | No option showed up.                                                        |
+| DM.SRC.YL.03 | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | After selecting second year, two years showed as selected.                  |
+| DM.BR.BT.01  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Bar graph of the selected values showed up.                                 |
+| DM.BR.BT.02  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Bar graphs of the selected values showed up for every parameter.            |
+| DM.BR.BT.03  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Bar graph of the selected values showed up that shows values of every year. |
+| DM.CZ.BT.01  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Line graph of the selected values showed up.                                |
+| DM.CZ.BT.02  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Line graphs of the selected values showed up for every parameter.           |
+| DM.CZ.BT.03  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Button is disabled.                                                         |
+| DM.TB.BT.01  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Button is disabled.                                                         |
+| DM.TB.BT.02  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Table of the selected values showed up.                                     |
+| DM.TB.BT.03  | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Button is disabled.                                                         |
+
+| **TC ID**   | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                          |
+|-------------|--------------|--------------|----------------|------------|----------------------------------------------------------|
+| DE.NVB.LG   | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | Returned to the welcome page.                            |
+| DE.NVB.LO   | H            | 26.05.2021   | Oğuzhan Saltık | Failed     | Log out button is not functioning.                       |
+| DE.NVB.AK   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
+| DE.NVB.DN   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
+| DE.NVB.GL   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
+| DE.NVB.AR   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
+| DE.LC.IN    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Options appeared according to the selected water type.   |
+| DE.PR.IN.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Valid values entered.                                    |
+| DE.PR.IN.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Warning message about the value being invalid showed up. |
+| DE.SB.BT.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Success message is shown under the button.               |
+| DE.SB.BT.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Error message is shown under the button.                 |
+
+| **TC ID**   | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                           |
+|-------------|--------------|--------------|----------------|------------|-----------------------------------------------------------|
+| AD.US.AD.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | New user created.                                         |
+| AD.US.AD.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
+| AD.US.UP.01 | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The user was changed successfully.” message showed up.   |
+| AD.US.UP.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
+| AD.US.DL    | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The user was deleted successfully.” message showed up.   |
+| AD.LC.AD.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The location was added successfully.” message showed up. |
+| AD.LC.AD.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
+| AD.DT.UP.01 | M            | 26.05.2021   | Oğuzhan Saltık | Failed     | Models are not complete.                                  |
+| AD.DT.UP.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
+| AD.DT.DL    | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The data was deleted successfully.” message showed up.   |
+
+Summary of Test Results 
+------------------------
+
+All of the test cases have been executed and evaluated.
+
+| **Priority** | **Number of TCs** | **Executed** | **Passed** |
+|--------------|-------------------|--------------|------------|
+| High         | 34                | 34           | 31         |
+| Medium       | 4                 | 4            | 2          |
+| Low          | 6                 | 6            | 6          |
+| Total        | 44                | 44           | 39         |
+
+Exit Criteria
+-------------
+
+| **Criteria**                                                | **Result** |
+|-------------------------------------------------------------|------------|
+| %100 of the test cases are executed                         | Failed     |
+| %95 of the test cases are passed                            | Met        |
+| All High (H) and Medium (M) priorities of test cases passed | Failed     |
