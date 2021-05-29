@@ -1,5 +1,3 @@
-# Installation Guide
-
 ## Installation with Docker
 
 - Our Dockerized project have to be builded, so docker must be installed.
