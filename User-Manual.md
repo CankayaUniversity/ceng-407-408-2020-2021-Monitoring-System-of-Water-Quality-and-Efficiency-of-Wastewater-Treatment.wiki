@@ -1,3 +1,48 @@
+Table of Contents
+=================
+
+[<span class="underline">Table of Contents</span>](#table-of-contents)
+
+[<span class="underline">User Manual</span>](#user-manual)
+
+[<span class="underline">Login</span>](#login)
+
+[<span class="underline">Decision Maker
+User</span>](#decision-maker-user)
+
+> [<span class="underline">Select Options</span>](#select-options)
+>
+> [<span class="underline">Visualize</span>](#visualize)
+>
+> [<span class="underline">All Years</span>](#all-years)
+>
+> [<span class="underline">Table</span>](#table)
+>
+> [<span class="underline">All Parameters</span>](#all-parameters)
+>
+> [<span class="underline">Export</span>](#export)
+
+[<span class="underline">Data Entry User</span>](#data-entry-user)
+
+> [<span class="underline">Enter Location
+> Information</span>](#enter-location-information)
+>
+> [<span class="underline">Enter Values</span>](#enter-values)
+
+[<span class="underline">Admin</span>](#admin)
+
+> [<span class="underline">Login</span>](#login-1)
+>
+> [<span class="underline">Groups</span>](#groups)
+>
+> [<span class="underline">Users</span>](#users)
+>
+> [<span class="underline">Locations</span>](#locations)
+>
+> [<span class="underline">Values</span>](#values)
+>
+> [<span class="underline">Parameters</span>](#parameters)
+
 Login
 =====
 
@@ -122,17 +167,125 @@ Admin can add, change or delete Groups, Users and data information.
 Admin can log out by clicking the “LOG OUT” button on the top right of
 the screen.
 
-<img src="user_manual_images/image10.png" style="width:6.5in;height:3.13889in" />
+Groups
+------
+
+<img src="media/image27.png" style="width:6.5in;height:2.59722in" />
+
+Admin can add a new group that defines the user type. Admin can search
+groups name using search bar.
+
+<img src="media/image28.png" style="width:6.5in;height:4.45833in" />
+
+After admin set up the name and permissions, clicks the “SAVE” button on
+the left bottom of the screen.
+
+<img src="media/image29.png" style="width:6.5in;height:3.08333in" />
+
+After creating the group, the system automatically returns to the list
+page where all the groups are shown. Clicking the name will lead the
+admin to the update page.
+
+<img src="media/image30.png" style="width:6.5in;height:4.44444in" />
+
+Admin can change permissions of the group and click “SAVE”. Also admin
+can delete the group by clicking “Delete” button on the bottom left of
+the screen.
+
+Users
+-----
+
+<img src="media/image31.png" style="width:6.5in;height:2.79167in" />
 
 Admin can add a new User by clicking the “Users” in the left navbar then
-click “ADD USER” button in the top right of the screen.
+clicking the “ADD USER” button in the top right of the screen.
 
-<img src="user_manual_images/image5.png" style="width:6.5in;height:3.41667in" />
+<img src="media/image32.png" style="width:6.5in;height:3.41667in" />
 
-Admin enters the required informations and clicks “SAVE”. Same procedure
-applies to adding new data information.
+Admin enters the required informations and clicks “SAVE”.
 
-<img src="user_manual_images/image17.png" style="width:6.5in;height:3.125in" />
+<img src="media/image33.png" style="width:6.5in;height:3.68056in" />
 
-Admin can change information fields by clicking “SAVE” after editing.
-Admin can delete the data by clicking “Delete”.
+<img src="media/image34.png" style="width:6.5in;height:4.09722in" />
+
+<img src="media/image35.png" style="width:6.5in;height:5.25in" />
+
+After creating the user system automatically returns to the edit page.
+Admin can change name, e-mail address, groups and permissions of the
+user with the edit page. Admin can delete the user by clicking “Delete”
+button.
+
+Locations
+---------
+
+<img src="media/image36.png" style="width:6.5in;height:2.88889in" />
+
+Admin can add a new location by clicking the “Bölgeler” in the left
+navbar then clicking the “ADD BÖLGE” button in the top right of the
+screen. Admin can search locations with location name, place name and
+date using search bar.
+
+<img src="media/image37.png" style="width:6.5in;height:3.16667in" />
+
+Admin enters the required informations and clicks “SAVE”.
+
+<img src="media/image38.png" style="width:6.5in;height:2.98611in" />
+
+After creating the user, the system automatically returns to the list
+page where all the locations are shown. Clicking the name will lead the
+admin to the update page.
+
+<img src="media/image39.png" style="width:6.5in;height:3.19444in" />
+
+Admin can change location name, sample code, place name and coordinates
+of the location. Admin can delete the location by clicking the “Delete”
+button.
+
+Values
+------
+
+<img src="media/image40.png" style="width:6.5in;height:2.66667in" />
+
+Admin can add a new value by clicking the “Değerler” in the left navbar
+then clicking the “ADD DEĞER” button in the top right of the screen.
+Admin can search datas with location name, place name, parameter and
+date using search bar.
+
+<img src="media/image41.png" style="width:6.5in;height:5.33333in" />
+
+Admin enters the required informations and clicks “SAVE”.
+
+<img src="media/image42.png" style="width:6.5in;height:2.31944in" />
+
+After creating the data, the system automatically returns to the list
+page where all the datas are shown. Clicking the name will lead the
+admin to the update page.
+
+<img src="media/image43.png" style="width:6.5in;height:5.31944in" />
+
+Admin can change parameter, water source stype, location, value and date
+of the value. Admin can delete the data by clicking the “Delete” button.
+
+Parameters
+----------
+
+<img src="media/image44.png" style="width:6.5in;height:2.69444in" />
+
+Admin can add a new parameter by clicking the “Parametreler” in the left
+navbar then clicking the “ADD PARAMETRE” button in the top right of the
+screen. Admin can search parameter names using search bar.
+
+<img src="media/image45.png" style="width:6.5in;height:2.59722in" />
+
+Admin enters the required informations and clicks “SAVE”.
+
+<img src="media/image46.png" style="width:6.5in;height:2.26389in" />
+
+After creating the parameter, the system automatically returns to the
+list page where all the parameters are shown. Clicking the name will
+lead the admin to the update page.
+
+<img src="media/image47.png" style="width:6.5in;height:2.625in" />
+
+Admin can change name, minimum and maximum values of the parameter.
+Admin can delete the parameter by clicking the “Delete” button.
