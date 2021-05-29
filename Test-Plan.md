@@ -1,270 +1,73 @@
-Table of Contents
-=================
+# Table of contents
 
-[<span class="underline">Table of Contents</span>](#table-of-contents)
-
-[<span class="underline">Introduction</span>](#introduction)
-
-> [<span class="underline">Version Control</span>](#version-control)
->
-> [<span class="underline">Overview</span>](#overview)
->
-> [<span class="underline">Scope</span>](#scope)
->
-> [<span class="underline">Terminology</span>](#terminology)
-
-[<span class="underline">Features To Be
-Tested</span>](#features-to-be-tested)
-
-> [<span class="underline">Graphical User Interface
-> (GUI)</span>](#graphical-user-interface-gui)
->
-> [<span class="underline">Administrator Mode
-> (AD)</span>](#administrator-mode-ad)
->
-> [<span class="underline">Data Entry Operator Mode
-> (DE)</span>](#data-entry-operator-mode-de)
->
-> [<span class="underline">Decision Maker Mode
-> (DM)</span>](#decision-maker-mode-dm)
-
-[<span class="underline">Item Pass/Fail
-Criteria</span>](#item-passfail-criteria)
-
-> [<span class="underline">Exit Criteria</span>](#exit-criteria)
-
-[<span class="underline">References</span>](#references)
-
-[<span class="underline">Test Design
-Specifications</span>](#test-design-specifications)
-
-> [<span class="underline">Graphical User
-> Interface</span>](#graphical-user-interface)
->
-> [<span class="underline">Subfeatures to be
-> tested</span>](#subfeatures-to-be-tested)
->
-> [<span class="underline">Login Button
-> (UI.LG.BT)</span>](#login-button-ui.lg.bt)
->
-> [<span class="underline">Test Cases</span>](#test-cases)
->
-> [<span class="underline">Decision Maker
-> Mode</span>](#decision-maker-mode)
->
-> [<span class="underline">Subfeatures to be
-> tested</span>](#subfeatures-to-be-tested-1)
->
-> [<span class="underline">Navbar Logo and WQPMS
-> (DM.NVB.LG)</span>](#navbar-logo-and-wqpms-dm.nvb.lg)
->
-> [<span class="underline">Navbar Logout Button
-> (DM.NVB.LO)</span>](#navbar-logout-button-dm.nvb.lo)
->
-> [<span class="underline">Navbar Akarsu Button
-> (DM.NVB.AK)</span>](#navbar-akarsu-button-dm.nvb.ak)
->
-> [<span class="underline">Navbar Deniz Button
-> (DM.NVB.DN)</span>](#navbar-deniz-button-dm.nvb.dn)
->
-> [<span class="underline">Navbar Göl Button
-> (DM.NVB.GL)</span>](#navbar-göl-button-dm.nvb.gl)
->
-> [<span class="underline">Navbar Arıtma Button
-> (DM.NVB.AR)</span>](#navbar-arıtma-button-dm.nvb.ar)
->
-> [<span class="underline">Search Container Bölge Dropdown
-> (DM.SRC.BL)</span>](#search-container-bölge-dropdown-dm.src.bl)
->
-> [<span class="underline">Search Container Yer Dropdown
-> (DM.SRC.YR)</span>](#search-container-yer-dropdown-dm.src.yr)
->
-> [<span class="underline">Search Container Parametre Dropdown
-> (DM.SRC.PR)</span>](#search-container-parametre-dropdown-dm.src.pr)
->
-> [<span class="underline">Search Container Yıl Dropdown
-> (DM.SRC.YL)</span>](#search-container-yıl-dropdown-dm.src.yl)
->
-> [<span class="underline">Bar Button
-> (DM.BR.BT)</span>](#bar-button-dm.br.bt)
->
-> [<span class="underline">Çizgi Button
-> (DM.CZ.BT)</span>](#çizgi-button-dm.cz.bt)
->
-> [<span class="underline">Tablo
-> Button(DM.TB.BT)</span>](#tablo-buttondm.tb.bt)
->
-> [<span class="underline">Test Cases</span>](#test-cases-1)
->
-> [<span class="underline">Data Entry Mode</span>](#data-entry-mode)
->
-> [<span class="underline">Subfeatures to be
-> tested</span>](#subfeatures-to-be-tested-2)
->
-> [<span class="underline">Navbar Logo and WQPMS
-> (DE.NVB.LG)</span>](#navbar-logo-and-wqpms-de.nvb.lg)
->
-> [<span class="underline">Logout Button
-> (DM.NVB.LO)</span>](#logout-button-dm.nvb.lo)
->
-> [<span class="underline">Navbar Akarsu Button
-> (DE.NVB.AK)</span>](#navbar-akarsu-button-de.nvb.ak)
->
-> [<span class="underline">Navbar Deniz Button
-> (DE.NVB.DN)</span>](#navbar-deniz-button-de.nvb.dn)
->
-> [<span class="underline">Navbar Göl Button
-> (DE.NVB.GL)</span>](#navbar-göl-button-de.nvb.gl)
->
-> [<span class="underline">Navbar Arıtma Button
-> (DE.NVB.AR)</span>](#navbar-arıtma-button-de.nvb.ar)
->
-> [<span class="underline">Location Input Table
-> (DE.LC.IN)</span>](#location-input-table-de.lc.in)
->
-> [<span class="underline">Parameter Input Table
-> (DE.PR.IN)</span>](#parameter-input-table-de.pr.in)
->
-> [<span class="underline">Submit Button
-> (DE.SB.BT)</span>](#submit-button-de.sb.bt)
->
-> [<span class="underline">Test Cases</span>](#test-cases-2)
->
-> [<span class="underline">Admin Mode</span>](#admin-mode)
->
-> [<span class="underline">Subfeatures to be
-> tested</span>](#subfeatures-to-be-tested-3)
->
-> [<span class="underline">Add User
-> Button(AD.US.AD)</span>](#add-user-buttonad.us.ad)
->
-> [<span class="underline">Update User Button
-> (AD.US.UP)</span>](#update-user-button-ad.us.up)
->
-> [<span class="underline">Delete User Button
-> (AD.US.DL)</span>](#delete-user-button-ad.us.dl)
->
-> [<span class="underline">Add New Location Button
-> (AD.LC.AD)</span>](#add-new-location-button-ad.lc.ad)
->
-> [<span class="underline">Update Data Button
-> (AD.DT.UP)</span>](#update-data-button-ad.dt.up)
->
-> [<span class="underline">Delete Data Button
-> (AD.DT.DL)</span>](#delete-data-button-ad.dt.dl)
->
-> [<span class="underline">Test Cases</span>](#test-cases-3)
-
-[<span class="underline">Detailed Test
-Cases</span>](#detailed-test-cases)
-
-> [<span class="underline">UI.LG.BT.01</span>](#ui.lg.bt.01)
->
-> [<span class="underline">UI.LG.BT.02</span>](#ui.lg.bt.02)
->
-> [<span class="underline">UI.LG.BT.03</span>](#ui.lg.bt.03)
->
-> [<span class="underline">UI.LG.BT.04</span>](#ui.lg.bt.04)
->
-> [<span class="underline">UI.LG.BT.05</span>](#ui.lg.bt.05)
->
-> [<span class="underline">DM.NVB.LG</span>](#dm.nvb.lg)
->
-> [<span class="underline">DM.NVB.LO</span>](#dm.nvb.lo)
->
-> [<span class="underline">DM.NVB.AK</span>](#dm.nvb.ak)
->
-> [<span class="underline">DM.NVB.DN</span>](#dm.nvb.dn)
->
-> [<span class="underline">DM.NVB.GL</span>](#dm.nvb.gl)
->
-> [<span class="underline">DM.NVB.AR</span>](#dm.nvb.ar)
->
-> [<span class="underline">DM.SRC.BL</span>](#dm.src.bl)
->
-> [<span class="underline">DM.SRC.YR.01</span>](#dm.src.yr.01)
->
-> [<span class="underline">DM.SRC.YR.02</span>](#dm.src.yr.02)
->
-> [<span class="underline">DM.SRC.PR.01</span>](#dm.src.pr.01)
->
-> [<span class="underline">DM.SRC.PR.02</span>](#dm.src.pr.02)
->
-> [<span class="underline">DM.SRC.YL.01</span>](#dm.src.yl.01)
->
-> [<span class="underline">DM.SRC.YL.02</span>](#dm.src.yl.02)
->
-> [<span class="underline">DM.SRC.YL.03</span>](#dm.src.yl.03)
->
-> [<span class="underline">DM.BR.BT.01</span>](#dm.br.bt.01)
->
-> [<span class="underline">DM.BR.BT.02</span>](#dm.br.bt.02)
->
-> [<span class="underline">DM.BR.BT.03</span>](#dm.br.bt.03)
->
-> [<span class="underline">DM.CZ.BT.01</span>](#dm.cz.bt.01)
->
-> [<span class="underline">DM.CZ.BT.02</span>](#dm.cz.bt.02)
->
-> [<span class="underline">DM.CZ.BT.03</span>](#dm.cz.bt.03)
->
-> [<span class="underline">DM.TB.BT.01</span>](#dm.tb.bt.01)
->
-> [<span class="underline">DM.TB.BT.02</span>](#dm.tb.bt.02)
->
-> [<span class="underline">DM.TB.BT.03</span>](#dm.tb.bt.03)
->
-> [<span class="underline">DE.NVB.LG</span>](#de.nvb.lg)
->
-> [<span class="underline">DE.NVB.LO</span>](#de.nvb.lo)
->
-> [<span class="underline">DE.NVB.AK</span>](#de.nvb.ak)
->
-> [<span class="underline">DE.NVB.DN</span>](#de.nvb.dn)
->
-> [<span class="underline">DE.NVB.GL</span>](#de.nvb.gl)
->
-> [<span class="underline">DE.NVB.AR</span>](#de.nvb.ar)
->
-> [<span class="underline">DE.LC.IN</span>](#de.lc.in)
->
-> [<span class="underline">DE.PR.IN.01</span>](#de.pr.in.01)
->
-> [<span class="underline">DE.PR.IN.02</span>](#de.pr.in.02)
->
-> [<span class="underline">DE.SB.BT.01</span>](#de.sb.bt.01)
->
-> [<span class="underline">DE.SB.BT.02</span>](#de.sb.bt.02)
->
-> [<span class="underline">AD.US.AD.01</span>](#ad.us.ad.01)
->
-> [<span class="underline">AD.US.AD.02</span>](#ad.us.ad.02)
->
-> [<span class="underline">AD.US.UP.01</span>](#ad.us.up.01)
->
-> [<span class="underline">AD.US.UP.02</span>](#ad.us.up.02)
->
-> [<span class="underline">AD.US.DL</span>](#ad.us.dl)
->
-> [<span class="underline">AD.LC.AD.01</span>](#ad.lc.ad.01)
->
-> [<span class="underline">AD.LC.AD.02</span>](#ad.lc.ad.02)
->
-> [<span class="underline">AD.DT.UP.01</span>](#ad.dt.up.01)
->
-> [<span class="underline">AD.DT.UP.02</span>](#ad.dt.up.02)
->
-> [<span class="underline">AD.DT.DL</span>](#ad.dt.dl)
-
-[<span class="underline">Test Results</span>](#test-results)
-
-> [<span class="underline">Individual Test
-> Results</span>](#individual-test-results)
->
-> [<span class="underline">Summary of Test
-> Results</span>](#summary-of-test-results)
->
-> [<span class="underline">Exit Criteria</span>](#exit-criteria-1)
+- [Introduction](#introduction)
+  - [Version Control](#version-control)
+  - [Overview](#overview)
+  - [Scope](#scope)
+  - [Terminology](#terminology)
+- [Features To Be Tested](#features-to-be-tested)
+  - [Graphical User Interface (GUI)](#graphical-user-interface-gui)
+  - [Administrator Mode (AD)](#administrator-mode-ad)
+  - [Data Entry Operator Mode (DE)](#data-entry-operator-mode-de)
+  - [Decision Maker Mode (DM)](#decision-maker-mode-dm)
+- [Item Pass/Fail Criteria](#item-passfail-criteria)
+  - [Exit Criteria](#exit-criteria)
+- [References](#references)
+- [Test Design Specifications](#test-design-specifications)
+  - [Graphical User Interface](#graphical-user-interface)
+  - [Decision Maker Mode](#decision-maker-mode)
+  - [Data Entry Mode](#data-entry-mode)
+  - [Admin Mode](#admin-mode)
+- [Detailed Test Cases](#detailed-test-cases)
+  - [UI.LG.BT.01](#uilgbt01)
+  - [UI.LG.BT.02](#uilgbt02)
+  - [UI.LG.BT.03](#uilgbt03)
+  - [UI.LG.BT.04](#uilgbt04)
+  - [UI.LG.BT.05](#uilgbt05)
+  - [DM.NVB.LG](#dmnvblg)
+  - [DM.NVB.LO](#dmnvblo)
+  - [DM.NVB.AK](#dmnvbak)
+  - [DM.NVB.DN](#dmnvbdn)
+  - [DM.NVB.GL](#dmnvbgl)
+  - [DM.NVB.AR](#dmnvbar)
+  - [DM.SRC.BL](#dmsrcbl)
+  - [DM.SRC.YR.01](#dmsrcyr01)
+  - [DM.SRC.YR.02](#dmsrcyr02)
+  - [DM.SRC.PR.01](#dmsrcpr01)
+  - [DM.SRC.PR.02](#dmsrcpr02)
+  - [DM.SRC.YL.01](#dmsrcyl01)
+  - [DM.SRC.YL.02](#dmsrcyl02)
+  - [DM.SRC.YL.03](#dmsrcyl03)
+  - [DM.BR.BT.01](#dmbrbt01)
+  - [DM.BR.BT.02](#dmbrbt02)
+  - [DM.BR.BT.03](#dmbrbt03)
+  - [DM.CZ.BT.01](#dmczbt01)
+  - [DM.CZ.BT.02](#dmczbt02)
+  - [DM.CZ.BT.03](#dmczbt03)
+  - [DM.TB.BT.01](#dmtbbt01)
+  - [DM.TB.BT.02](#dmtbbt02)
+  - [DM.TB.BT.03](#dmtbbt03)
+  - [DE.NVB.LG](#denvblg)
+  - [DE.NVB.LO](#denvblo)
+  - [DE.NVB.AK](#denvbak)
+  - [DE.NVB.DN](#denvbdn)
+  - [DE.NVB.GL](#denvbgl)
+  - [DE.NVB.AR](#denvbar)
+  - [DE.LC.IN](#delcin)
+  - [DE.PR.IN.01](#deprin01)
+  - [DE.PR.IN.02](#deprin02)
+  - [DE.SB.BT.01](#desbbt01)
+  - [DE.SB.BT.02](#desbbt02)
+  - [AD.US.AD.01](#adusad01)
+  - [AD.US.AD.02](#adusad02)
+  - [AD.US.UP.01](#adusup01)
+  - [AD.US.UP.02](#adusup02)
+  - [AD.US.DL](#adusdl)
+  - [AD.LC.AD.01](#adlcad01)
+  - [AD.LC.AD.02](#adlcad02)
+  - [AD.DT.UP.01](#addtup01)
+  - [AD.DT.UP.02](#addtup02)
+  - [AD.DT.DL](#addtdl)
 
 Introduction
 ============
