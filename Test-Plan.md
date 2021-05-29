@@ -18,7 +18,7 @@
   - [Decision Maker Mode](#decision-maker-mode)
   - [Data Entry Mode](#data-entry-mode)
   - [Admin Mode](#admin-mode)
-- <details><summary>[Detailed Test Cases](#detailed-test-cases)</summary>
+- [Detailed Test Cases](#detailed-test-cases)
   - [UI.LG.BT.01](#uilgbt01)
   - [UI.LG.BT.02](#uilgbt02)
   - [UI.LG.BT.03](#uilgbt03)
@@ -68,7 +68,6 @@
   - [AD.DT.UP.01](#addtup01)
   - [AD.DT.UP.02](#addtup02)
   - [AD.DT.DL](#addtdl)
-  </details>
 
 Introduction
 ============
