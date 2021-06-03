@@ -2180,13 +2180,13 @@ All of the test cases have been executed and evaluated.
 For our prediction results, we tested different models and decided to go with a Stacked LSTM model for time series prediction. This model achieved 91% accuracy and 0.0015 Mean Squared Error (MSE). You can see our results below.
 
 <figure>
-  <img src="../final_project_report_images/lstm_Fekal_Koliform.png" style="width:100%">
-  <img src="../final_project_report_images/lstm_Çözünmüş_Oksijen.png" style="width:100%">
-  <img src="../final_project_report_images/lstm_Kimyasal_Oksijen_İhtiyacı.png" style="width:100%">
-  <img src="../final_project_report_images/lstm_Nitrat_Azotu.png" style="width:100%">
-  <img src="../final_project_report_images/lstm_Toplam_Fosfor" style="width:100%">
-  <img src="../final_project_report_images/lstm_Toplam_Koliform.png" style="width:100%">
-  <img src="../final_project_report_images/lstm_Toplam_Kjeldahl_Azotu.png" style="width:100%">
+  <img src="final_project_report_images/lstm_Fekal_Koliform.png"            style="width:100%">
+  <img src="final_project_report_images/lstm_Çözünmüş_Oksijen.png"          style="width:100%">
+  <img src="final_project_report_images/lstm_Kimyasal_Oksijen_İhtiyacı.png" style="width:100%">
+  <img src="final_project_report_images/lstm_Nitrat_Azotu.png"              style="width:100%">
+  <img src="final_project_report_images/lstm_Toplam_Fosfor"                 style="width:100%">
+  <img src="final_project_report_images/lstm_Toplam_Koliform.png"           style="width:100%">
+  <img src="final_project_report_images/lstm_Toplam_Kjeldahl_Azotu.png"     style="width:100%">
 </figure>
 
 ## REFERENCES
