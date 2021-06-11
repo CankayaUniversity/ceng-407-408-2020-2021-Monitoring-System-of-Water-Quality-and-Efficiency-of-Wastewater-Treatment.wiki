@@ -10,3 +10,4 @@
 - [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Monitoring-System-of-Water-Quality-and-Efficiency-of-Wastewater-Treatment/wiki/User-Manual)
 - [Test Plan Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Monitoring-System-of-Water-Quality-and-Efficiency-of-Wastewater-Treatment/wiki/Test-Plan-Results)
 - [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Monitoring-System-of-Water-Quality-and-Efficiency-of-Wastewater-Treatment/wiki/Final-Project-Report)
+- [Project Poster](Project-Poster-Final.pdf)
