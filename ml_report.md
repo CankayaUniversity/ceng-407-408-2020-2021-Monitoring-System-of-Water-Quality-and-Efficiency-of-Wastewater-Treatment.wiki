@@ -63,13 +63,13 @@ In addition to single LSTM, we used return_states and return_sequences for this 
 ### Line and Scatter Plots
 <figure>
   <figcaption>Çözünmüş Oksijen</figcaption>
-  <img src="ml_images/stacked/lstm_Çözünmüş_Oksijen.png" style="width:100%">
+  <img src="ml_images/stacked/lstm_11.png" style="width:100%">
   <img src="ml_images/stacked/lstm12.png" style="width:100%">
 </figure>
 
 <figure>
   <figcaption>Kimyasal Oksijen İhtiyacı</figcaption>
-  <img src="ml_images/stacked/lstm_Kimyasal_Oksijen_İhtiyacı.png" style="width:100%">
+  <img src="ml_images/stacked/lstm_9.png" style="width:100%">
   <img src="ml_images/stacked/lstm8.png" style="width:100%">
 </figure>
 
@@ -110,7 +110,7 @@ Prediction in ARIMA is done by selecting a single column. By this, the model is 
 </figure>
 
 <figure>
-  <img src="ml_images/arima/arima_Kimyasal_Oksijen_İhtiyacı.png" style="width:75%">
+  <img src="ml_images/arima/arima_Kimyasal_Oksijen.png" style="width:75%">
 </figure>
 
 <figure>
@@ -118,5 +118,5 @@ Prediction in ARIMA is done by selecting a single column. By this, the model is 
 </figure>
 
 <figure>
-  <img src="ml_images/arima/arima_Çözünmüş_Oksijen.png" style="width:75%">
+  <img src="ml_images/arima/arima_co.png" style="width:75%">
 </figure>
