@@ -9,15 +9,15 @@ Tables of Individual Test Results
 | **TC ID**   | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                         |
 |-------------|--------------|--------------|----------------|------------|---------------------------------------------------------|
 | UI.LG.BT.01 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in.                                         |
-| UI.LG.BT.02 | M            | 27.05.2021   | Oğuzhan Saltık | Failed     | Login page is not complete yet.                         |
+| UI.LG.BT.02 | M            | 27.05.2021   | Oğuzhan Saltık | Pass       | Error message shown.         
 | UI.LG.BT.03 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in and directed to the Decision Maker page. |
-| UI.LG.BT.04 | H            | 27.05.2021   | Oğuzhan Saltık | Failed     | Login page is not complete yet.                         |
+| UI.LG.BT.04 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in and directed to admin page.                         |
 | UI.LG.BT.05 | H            | 27.05.2021   | Oğuzhan Saltık | Pass       | User logged in and directed to the Data Entry page.     |
 
 | **TC ID**    | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                                             |
 |--------------|--------------|--------------|----------------|------------|-----------------------------------------------------------------------------|
 | DM.NVB.LG    | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | Returned to the welcome page.                                               |
-| DM.NVB.LO    | H            | 26.05.2021   | Oğuzhan Saltık | Failed     | Log out button is not functioning.                                          |
+| DM.NVB.LO    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | User logged out and returned to login page.                                         |
 | DM.NVB.AK    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
 | DM.NVB.DN    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
 | DM.NVB.GL    | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type.                    |
@@ -43,7 +43,7 @@ Tables of Individual Test Results
 | **TC ID**   | **Priority** | **Date Run** | **Run By**     | **Result** | **Explanation**                                          |
 |-------------|--------------|--------------|----------------|------------|----------------------------------------------------------|
 | DE.NVB.LG   | L            | 26.05.2021   | Oğuzhan Saltık | Pass       | Returned to the welcome page.                            |
-| DE.NVB.LO   | H            | 26.05.2021   | Oğuzhan Saltık | Failed     | Log out button is not functioning.                       |
+| DE.NVB.LO   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | User logged out and returned to login page.                      |
 | DE.NVB.AK   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
 | DE.NVB.DN   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
 | DE.NVB.GL   | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | Dropdowns appeared according to the selected water type. |
@@ -63,7 +63,7 @@ Tables of Individual Test Results
 | AD.US.DL    | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The user was deleted successfully.” message showed up.   |
 | AD.LC.AD.01 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The location was added successfully.” message showed up. |
 | AD.LC.AD.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
-| AD.DT.UP.01 | M            | 26.05.2021   | Oğuzhan Saltık | Failed     | Models are not complete.                                  |
+| AD.DT.UP.01 | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | Admin updated the data.                      |
 | AD.DT.UP.02 | H            | 26.05.2021   | Oğuzhan Saltık | Pass       | “Please correct the error below” message showed up.       |
 | AD.DT.DL    | M            | 26.05.2021   | Oğuzhan Saltık | Pass       | “The data was deleted successfully.” message showed up.   |
 
@@ -74,16 +74,16 @@ All of the test cases have been executed and evaluated.
 
 | **Priority** | **Number of TCs** | **Executed** | **Passed** |
 |--------------|-------------------|--------------|------------|
-| High         | 34                | 34           | 31         |
-| Medium       | 4                 | 4            | 2          |
+| High         | 34                | 34           | 34         |
+| Medium       | 4                 | 4            | 4          |
 | Low          | 6                 | 6            | 6          |
-| Total        | 44                | 44           | 39         |
+| Total        | 44                | 44           | 44         |
 
 Exit Criteria
 -------------
 
 | **Criteria**                                                | **Result** |
 |-------------------------------------------------------------|------------|
-| %100 of the test cases are executed                         | Failed     |
+| %100 of the test cases are executed                         | Met     |
 | %95 of the test cases are passed                            | Met        |
-| All High (H) and Medium (M) priorities of test cases passed | Failed     |
+| All High (H) and Medium (M) priorities of test cases passed | Met     |
