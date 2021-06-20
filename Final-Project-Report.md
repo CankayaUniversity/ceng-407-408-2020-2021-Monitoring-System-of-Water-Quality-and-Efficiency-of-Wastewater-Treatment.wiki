@@ -2177,19 +2177,6 @@ Exit Criteria
 | %95 of the test cases are passed                            | Met        |
 | All High (H) and Medium (M) priorities of test cases passed | Met     |
 
-### Prediction Results
-
-For our prediction results, we tested different models and decided to go with a Stacked LSTM model for time series prediction. This model achieved 91% accuracy and 0.0015 Mean Squared Error (MSE). You can see our results below.
-
-<figure>
-  <img src="final_project_report_images/lstm_Fekal_Koliform.png"            style="width:100%">
-  <img src="final_project_report_images/lstm_Cozunmus_Oksijen.png"          style="width:100%">
-  <img src="final_project_report_images/lstm_Kimyasal_Oksijen_Ihtiyaci.png" style="width:100%">
-  <img src="final_project_report_images/lstm_Nitrat_Azotu.png"              style="width:100%">
-  <img src="final_project_report_images/lstm_Toplam_Fosfor.png"                 style="width:100%">
-  <img src="final_project_report_images/lstm_Toplam_Koliform.png"           style="width:100%">
-  <img src="final_project_report_images/lstm_Toplam_Kjeldahl_Azotu.png"     style="width:100%">
-</figure>
 
 ## REFERENCES
 
