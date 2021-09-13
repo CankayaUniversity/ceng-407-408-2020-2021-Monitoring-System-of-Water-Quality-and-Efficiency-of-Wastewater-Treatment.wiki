@@ -19,7 +19,7 @@ Steps to install and run the frontend is as follows:
 
 Please note that the backend must also be running for the frontend to function correctly.
 
-# Deployment
+# Deployment - English
 
 This steps are heavily based on ["How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04"](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04). Following the tutorial is recommended in case of encountering any errors.
 Steps to deploy the system in a Ubuntu 20.04 server is as follows:
@@ -37,6 +37,8 @@ Steps to deploy the system in a Ubuntu 20.04 server is as follows:
             └── source
             ...
     ```
+- Move `db.sqlite3` file to `wqpms/source/backend`.
+- Move `.env` file to `wqpms/source/backend/backend`.
 - Install packages from the Ubuntu Repositories by executing the following: 
     ```
     $ sudo apt update
@@ -141,3 +143,129 @@ Steps to deploy the system in a Ubuntu 20.04 server is as follows:
     ```
 
 Please visit  ["How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04"](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04) for more informations.
+
+
+# Deployment - Türkçe
+
+Buradaki adımlar ["How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04"](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04) sayfasından baz alınarak hazırlanmıştır. Herhangi bir hata ile karşılaşmanız durumunda sayfayı ziyaret etmenizi öneririz.
+Sistemi Ubuntu 20.04 sunucusuna deploy etmenin adımları: 
+
+## Gereksinimler
+
+- [Repository](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Monitoring-System-of-Water-Quality-and-Efficiency-of-Wastewater-Treatment) indirin.
+- İndirdiğiniz dosyayı `home/sammy/` klasörüne çıkartın ve klasörün ismini "wqpms" olarak yeniden adlandırın. "sammy" kullanıcı için örnek bir isimdir. "sammy" yerine bilgisayarın kullanıcı ismini girin.
+- Dosya sıradüzeni aşağıdaki gibi olmalıdır:
+    ```
+    home
+    └── sammy
+        └── wqpms
+            └── Documents
+            └── source
+            ...
+    ```
+- `db.sqlite3` dosyasını `wqpms/source/backend` klasör yoluna taşıyın.
+- `.env` dosyasını `wqpms/source/backend/backend` klasör yoluna taşıyın.
+- Aşağıdaki kodu çalıştırarak gerekli olan paketleri indirin:
+    ```
+    $ sudo apt update
+    $ sudo apt install python3-pip python3-dev libpq-dev nginx curl
+    ```
+- "wqpms" dosyasının içinde virtual environment oluşturun. Detaylı bilgi için [buraya](https://rasulkireev.com/django-venv/) [(archive link)](https://archive.is/V6ZG3) tıklayın.
+- Virtual environment kurduktan sonra dosya sıradüzeni aşağıdaki gibi olmalıdır:
+    ```
+    home
+    └── sammy
+        └── wqpms
+            └── Documents
+            └── source
+            └── venv
+            ...
+    ```
+- `source/backend/backend/settings.py` dosyasını açın ve sunucunun domain'i veya ip adresini ALLOWED_HOSTS kısmına ekleyin.
+    ```
+    ALLOWED_HOSTS = ['your_server_domain_or_IP', 'second_domain_or_IP', . . ., 'localhost']
+    ```
+## Gunicorn Kurulumu ve Ayarları
+
+- "wqpms" dosyasının içindeki virtual environment'ı `source venv/bin/activate` kodunu çalıştırarak aktive edin.
+- Gunicorn'u kurmak için `pip install gunicorn` kodunu çalıştırın.
+- Port 8000'e ulaşım izni sağlamak için `sudo ufw allow 8000` kodunu çalıştırın.
+- Gunicorn'un projeyi servis etmesini kontrol etmek için aşağıdaki kodu çalıştırın.
+    ```
+    $ cd /source/backend/backend
+    $ gunicorn --bind 0.0.0.0:8000 myproject.wsgi
+    ```
+- Virtual environment'ı `deactivate` kodunu çalıştırarak deaktive edin.
+- Gunicorn için systemd soketi oluşturmak ve açmak için `sudo nano /etc/systemd/system/gunicorn.socket` kodunu çalıştırın.
+- İçerisine aşağıdakileri yazın:
+    ```
+    [Unit]
+    Description=gunicorn socket
+
+    [Socket]
+    ListenStream=/run/gunicorn.sock
+
+    [Install]
+    WantedBy=sockets.target
+    ```
+- Systemd servis dosyası oluşturmak ve açmak için `sudo nano /etc/systemd/system/gunicorn.service` kodunu çalıştırın.
+- İçerisine aşağıdakileri yazın:
+    ```
+    [Unit]
+    Description=gunicorn daemon
+    Requires=gunicorn.socket
+    After=network.target
+
+    [Service]
+    User=sammy
+    Group=www-data
+    WorkingDirectory=/home/sammy/wqpms/source/backend
+    ExecStart=/home/sammy/wqpms/venv/bin/gunicorn \
+            --access-logfile - \
+            --workers 3 \
+            --bind unix:/run/gunicorn.sock \
+            myproject.wsgi:application
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+    Lütfen burada "sammy" yazan yerleri kullanıcı isminiz ile değiştirin.
+- Gunicorn soketini çalıştırmak ve etkinleştirmek için aşağıdaki kodu çalışltırın:
+    ```
+    $ sudo systemctl start gunicorn.socket
+    $ sudo systemctl enable gunicorn.socket
+    ```
+- Sokete bağlantı yollamak için `curl --unix-socket /run/gunicorn.sock localhost` kodunu çalıştırın.
+
+## Nginx Ayarları
+
+- Yeni bir sunucu bloğu oluşturmak ve açmak için `sudo nano /etc/nginx/sites-available/wqpms` kodunu çalıştırın.
+- İçerisine aşağıdakileri yazın:
+    ```
+    server {
+        listen 80;
+        server_name server_domain_or_IP;
+
+        location = /favicon.ico { access_log off; log_not_found off; }
+        location /static/ {
+            root /home/sammy/wqpms/source/backend/base;
+        }
+
+        location / {
+            include proxy_params;
+            proxy_pass http://unix:/run/gunicorn.sock;
+        }
+    }
+    ```
+    Lütfen "server_domain_or_IP" yazan yerleri sunucunun domaini veya ip adresi ile değiştiriniz.
+    Lütfen "sammy" yazan yerleri kullanıcı isminiz ile değiştiriniz.
+- Dosyayı etkinleştirmek için `sudo ln -s /etc/nginx/sites-available/wqpms /etc/nginx/sites-enabled` kodunu çalıştırarak dosyayı "sites-enabled" klasörüne bağlayın.
+- Yazım yanlışı olup olmadığını görmek için `sudo nginx -t` kodunu çalıştırın.
+- Eğer bir hata almazsanız, Nginx'i `sudo systemctl restart nginx` kodunu çalıştırarak yeniden başlatın.
+- Port 80 için güvenlik duvarını normal trafiğe açmak ve port 8000 için kuralları silmek için aşağıdaki kodu çalıştırın:
+    ```
+    sudo ufw delete allow 8000
+    sudo ufw allow 'Nginx Full'
+    ```
+
+Daha fazla bilgi almak için lütfen ["How To Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 20.04"](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-20-04) sayfasını ziyaret edin.
